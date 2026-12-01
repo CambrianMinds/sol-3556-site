@@ -45,7 +45,7 @@ npx playwright install chromium firefox
 npm test
 ```
 
-The test runner starts and stops its own loopback server on port 8767. It checks Chromium and Firefox at desktop/tablet widths and at 360, 430 and 320 px, including mobile introduction/photo order, all four demonstration steps, six anchors and eighteen withheld observations, full-precision overlay coordinates, keyboard/touch controls, static fallback, every local link and every public file's HTTP hash. Runtime requests outside the local server are blocked. Set `SOL3556_TEST_PORT` to change the test port.
+The test runner starts and stops its own loopback server on port 8767. It checks Chromium and Firefox at desktop/tablet widths and at 320, 360, 390 and 430 px, including mobile introduction/photo order, all four demonstration steps, six anchors and eighteen withheld observations, full-precision overlay coordinates, keyboard/touch controls, static fallback, every local link and every public file's HTTP hash. Runtime requests outside the local server are blocked. Set `SOL3556_TEST_PORT` to change the test port.
 
 ## Regenerate measurement assets
 
@@ -57,6 +57,7 @@ python -m venv .venv
 .venv/Scripts/python.exe tools/regenerate.py --check
 .venv/Scripts/python.exe tests/prediction-source.py
 python tools/verify_bundle.py
+python tests/measurement-scale.py
 ```
 
 On Linux/macOS, use `.venv/bin/python`. Package installation requires package access or a populated package cache. Reproduction itself reads the bundled unchanged ZIP and runs offline in temporary staging. Browser binaries are installed developer dependencies, not files copied from the original workspace.
@@ -100,3 +101,20 @@ pushes their master branches and deploys the verified public directory to Netlif
 The default invocation compares only; --apply builds/exports/checks locally. See
 PUBLIC-RELEASE.md in the research workspace for prerequisites and failure recovery.
 GitHub pushes alone do not deploy this site. No Git continuous deployment is enabled.
+
+## Quantitative explanation revision
+
+The homepage distinguishes the 85-point joint fit from the six-anchor / eighteen-point
+rear prediction. It explains RMS before using the term in the findings, gives nominal
+projected equivalents, and compares the rear prediction with a representative hair.
+The common-scale SVG uses 293, 111, 75 and 61 micrometers. The technical scale note
+under measurement protocols documents both instrument references, the historical
+focus-distance provenance and the unresolved product-camera transfer limitation.
+Canonical pixel results and all scientific downloads are unchanged by this revision.
+
+Run `python tests/measurement-scale.py` to verify the conversions and proportional
+SVG bars. `npm test` covers fourteen Chromium/Firefox viewport combinations,
+including 390 px, all four stages through direct-file offline viewing, keyboard/touch,
+explanation links and every public download's HTTP hash. Focused desktop/mobile
+screenshots of findings, the final demonstration and the scale (including grayscale)
+are generated in `qa/`. See `qa/README.md` for this revision's verification record.

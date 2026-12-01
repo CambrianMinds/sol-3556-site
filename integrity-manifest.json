@@ -108,8 +108,8 @@
     },
     {
       "path": "public/review/index.html",
-      "bytes": 13467,
-      "sha256": "d150d8873138318c644c587873cbc62dc01107a2d0a42a250adbcc6120a765c2"
+      "bytes": 13453,
+      "sha256": "d65b73f512e59abcdb29a69e263ebe9e0b7f810b4d64721f6e2d285693294672"
     },
     {
       "path": "public/site.js",

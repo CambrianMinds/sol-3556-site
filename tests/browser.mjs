@@ -74,6 +74,7 @@ try{
       const scale=await page.locator('#measurement-scale').innerText();
       for(const term of ['RMS = sqrt(sum(d_i','74 microradians','3.957','89.478','12.748','0.52%','0.111','0.061','maximum deviation','source-pixel results remain authoritative'])assert.ok(scale.includes(term),term);
       assert.equal(await page.locator('#measurement-scale a[href^="https://doi.org/"]').count(),2);
+      assert.equal(await page.locator('#measurement-scale .table-wrap').evaluate(e=>e.scrollWidth<=e.clientWidth+1),true,'Scale table fits narrow screens');
       const text=await page.locator('main').innerText();assert.ok(text.includes('0.3788')&&text.includes('0.2084'));assert.ok(await page.locator('a[data-resource]').count()>5);
       for(const[family,metrics]of Object.entries(regional.families))for(const key of ['rms_px','maximum_absolute_error_px'])assert.equal(await page.locator(`[data-regional="${family}-${key}"]`).textContent(),metrics[key].toFixed(4));
       assert.equal(await page.locator('a[href$="reconciliation.pdf"]').count(),0);
@@ -82,9 +83,10 @@ try{
      if([1440,430,390,360,320].includes(width)){
       if(location==='/'){
        await page.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
-       await page.locator('#demo').screenshot({path:path.join(qa,`${name}-${width}-compare.png`)});
-       await page.locator('#findings').screenshot({path:path.join(qa,`${name}-${width}-findings.png`)});
-       await page.locator('#physical-scale').screenshot({path:path.join(qa,`${name}-${width}-scale.png`)});
+       await page.locator('#demo').screenshot({path:path.join(qa,`${name}-${width}-compare.png`),style:'.header,.skip{visibility:hidden!important}'});
+       await page.locator('#findings').screenshot({path:path.join(qa,`${name}-${width}-findings.png`),style:'.header,.skip{visibility:hidden!important}'});
+       await page.locator('#physical-scale').screenshot({path:path.join(qa,`${name}-${width}-scale.png`),style:'.header,.skip{visibility:hidden!important}'});
+       if([1440,320].includes(width))await page.locator('#physical-scale').screenshot({path:path.join(qa,`${name}-${width}-scale-grayscale.png`),style:'.header,.skip{visibility:hidden!important}.measurement-scale img{filter:grayscale(1)}'});
       }
       await page.evaluate(()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur();window.scrollTo({top:0,behavior:'instant'});});
       await page.screenshot({path:path.join(qa,`${name}-${width}${location==='/'?'':'-review'}.png`),fullPage:true});
@@ -94,8 +96,8 @@ try{
    }
    const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:430,height:900}}),staticPage=await nojs.newPage();await staticPage.goto(base);
    assert.equal(await staticPage.locator('noscript a').getAttribute('href'),'assets/correspondence-figure.png');assert.equal(await staticPage.locator('.steps').isVisible(),false);assert.equal(await staticPage.locator('.step-actions').isVisible(),false);assert.equal((await staticPage.request.get(base+'/assets/correspondence-figure.png')).status(),200);await nojs.close();
-   const offline=await browser.newPage();await offline.goto(new URL('../public/index.html',import.meta.url).href);
-   await offline.locator('#demo[data-ready=true]').waitFor();await offline.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
+   const offline=await browser.newPage();await offline.context().setOffline(true);await offline.goto(new URL('../public/index.html',import.meta.url).href);
+   await checkDemo(offline);await offline.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
    assert.equal(await offline.locator('#test-layer').isVisible(),true,'Direct-file offline display');
    const arcError=await offline.evaluate(()=>{
     const d=window.SOL3556,p=document.querySelector('#curve-layer path'),length=p.getTotalLength(),theta=d.angle*Math.PI/180,c=Math.cos(theta),s=Math.sin(theta);

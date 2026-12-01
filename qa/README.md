@@ -1,5 +1,28 @@
 # Local verification output
 
+## Quantitative explanation revision
+
+The conversion check gives 0.292818 mm per original pixel, 0.1109194584 mm
+for 0.3788 px, and 0.0610232712 mm for 0.2084 px. The apparent-diameter
+comparison is 0.521%, rounded to 0.52%. All four SVG bars have a common origin
+and one linear scale; hair diameter is explicitly representative.
+
+The current browser suite covers fourteen Chromium/Firefox combinations at
+320, 360, 390, 430, 768, 1024 and 1440 px. It exercises all four demonstration
+stages, canonical coordinates, keyboard/touch, explanation anchors, static
+fallback, direct-file offline operation, local links and all public HTTP hashes.
+Focused screenshots are named `<browser>-<width>-findings.png`, `-compare.png`
+and `-scale.png`; 320/1440 scale screenshots also have grayscale versions.
+Capture-only styles hide the sticky header and skip link in focused screenshots
+to prevent fixed controls obscuring the photographed section.
+
+Scientific regeneration and the source-coordinate test pass: frozen scores and
+coordinates agree within 1e-10 native pixels; source/comparison images are
+byte-identical. Integrity verification checks all 131 archive payload files.
+The original migration baseline is preserved. The previous sections below
+describe earlier deliveries, rather than the current presentation inventory.
+
+
 ## Current presentation redesign
 
 The redesign has 24 public files. The scientific images, canonical JSON, paper,
