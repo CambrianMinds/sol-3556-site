@@ -2,6 +2,11 @@
   "frozen_archive_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d",
   "files": [
     {
+      "path": "public/assets/context-reference.jpg",
+      "bytes": 266238,
+      "sha256": "52124a58be141d448428a1b2b91ff9be2c44e3d81c2facbf5ac041d811ea022a"
+    },
+    {
       "path": "public/assets/context.webp",
       "bytes": 240550,
       "sha256": "f4eeb5bc92d8c06e29491dafc9d522342fb81c593fa81a115ee233bfe5f5cbcf"
@@ -10,6 +15,16 @@
       "path": "public/assets/correspondence-figure.png",
       "bytes": 39992,
       "sha256": "b6d9ffea8a62ba4d26cdf58a24c3b5d3c8dbd19f0f360d65c024d041d2bd2c14"
+    },
+    {
+      "path": "public/assets/geometry-display.js",
+      "bytes": 5296,
+      "sha256": "e4b99a2c19cd0f113c30b786b596fbe7cf2db257c034cd29bef46bc2e1513c72"
+    },
+    {
+      "path": "public/assets/mark.svg",
+      "bytes": 270,
+      "sha256": "1500cb6df89fc5e4aa6755bea0e9c3dc3d20f60d03eb0ecdd6c8ab228bde3768"
     },
     {
       "path": "public/assets/native-drxx.png",
@@ -28,13 +43,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 10712,
-      "sha256": "08f415eeccd5fd7750018f7ab202100ad162694e78fbacbf681f16db0be534f3"
-    },
-    {
-      "path": "public/prediction.js",
-      "bytes": 8361,
-      "sha256": "11fe059ced7697b1bdba17d9d088f7a919136aa15fcd1dbd7f2b23d674f4d72a"
+      "bytes": 10644,
+      "sha256": "3c65744bc859f6c29d0e5c989ab5de0462b2ba5f394aa1b885c673b347d465d2"
     },
     {
       "path": "public/resource-manifest.json",
@@ -98,18 +108,18 @@
     },
     {
       "path": "public/review/index.html",
-      "bytes": 9057,
-      "sha256": "512af7505cda001827800ec638e1b194157b69a2cdca8ebfb1e71b82f5097b28"
+      "bytes": 9301,
+      "sha256": "3a715740b5f88d4e6fd4ccabeb763e319d1f9785a9a948a45fdd9c36a752dfdc"
     },
     {
       "path": "public/site.js",
-      "bytes": 1285,
-      "sha256": "4095f1db8aa5fc15f8a809e25872dbbb39b2152fa108c9d5cc207e6113e4a914"
+      "bytes": 4960,
+      "sha256": "48f4245a9213b526f88fcbb9f66573c6e81e7156981f6c920712c3a4bc502b06"
     },
     {
       "path": "public/style.css",
-      "bytes": 9899,
-      "sha256": "bbe6ebe9e22700d76fb2722f8dae1f55803f141d3f8de75edfd5c8feab7bd284"
+      "bytes": 15960,
+      "sha256": "615d8d3d135817067ff64799c8e035006d5dc9213213535a2f589185207ae91f"
     }
   ]
 }

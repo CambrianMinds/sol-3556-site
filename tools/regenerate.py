@@ -4,6 +4,7 @@ import argparse,datetime,hashlib,importlib.metadata,json,shutil,tempfile
 import numpy as np
 from PIL import Image
 import _export
+import build_geometry_display
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def compare(a,b,path=''):
@@ -49,6 +50,12 @@ def main():
         if args.write:
             for source in _export.ASSETS.iterdir():shutil.copy2(source,ROOT/'public/assets'/source.name)
     after={p.relative_to(ROOT/'public').as_posix():sha(p) for p in (ROOT/'public').rglob('*') if p.is_file()}
+    canonical_display=json.loads((ROOT/'public/assets/prediction.json').read_text())
+    if args.write:
+        build_geometry_display.TARGET.write_text(build_geometry_display.render(canonical_display),encoding='utf-8',newline='\n')
+        after={p.relative_to(ROOT/'public').as_posix():sha(p) for p in (ROOT/'public').rglob('*') if p.is_file()}
+    else:
+        assert build_geometry_display.TARGET.read_text(encoding='utf-8')==build_geometry_display.render(canonical_display),'Offline display data differs'
     if not args.write:assert public_before==after,'Check mode modified the site'
     record=dict(passed=True,mode='write' if args.write else 'check',checked_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
         archive_sha256=_export.sha(_export.ARCHIVE),coordinate_tolerance_px=1e-10,canonical_data_match=True,

@@ -6,6 +6,15 @@ import numpy as np
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 data=json.loads((ROOT/'public/assets/prediction.json').read_text())
+display_source=(ROOT/'public/assets/geometry-display.js').read_text(encoding='utf-8')
+display=json.loads(display_source.split('window.SOL3556=',1)[1].removesuffix(';\n'))
+x,y,_,_=data['crop_xywh']
+for family in ['front','dorsal']:
+    np.testing.assert_allclose(np.array(display[family])+[x,y],data[family],atol=1e-10,rtol=0)
+np.testing.assert_allclose(np.array(display['rear'])[:,1:3]+[x,y],[r['observed_xy'] for r in data['rear']],atol=1e-10,rtol=0)
+np.testing.assert_allclose(np.array(display['rear'])[:,3:5]+[x,y],[r['comparison_xy'] for r in data['rear']],atol=1e-10,rtol=0)
+assert display['anchors']==[0,4,8,12,16,20]
+assert display['scores']['rear']==data['scores']['rear']
 archive=ROOT/'public/resources/sol-3556-independent-review-2026-11-24.zip'
 assert hashlib.sha256(archive.read_bytes()).hexdigest()==data['provenance']['archive_sha256']
 with tempfile.TemporaryDirectory(prefix='sol3556-presentation-test-') as tmp:

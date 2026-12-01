@@ -1,6 +1,8 @@
 # Sol 3556 standalone site
 
-This folder contains the current Sol 3556 site, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The original migration copied 24 public files; its immutable baseline remains in `bundle-manifest.json`. The current distribution has 22 files, including the focused 14-page research edition and updated two-page reviewer brief of 30 November 2026. `integrity-manifest.json` identifies the current bytes.
+This folder contains the current Sol 3556 site, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The original migration copied 24 public files; its immutable baseline remains in `bundle-manifest.json`. The redesigned distribution has 24 files, including the focused 14-page research edition and updated two-page reviewer brief of 30 November 2026. `integrity-manifest.json` identifies the current bytes.
+
+The presentation follows the supplied Sol 3556 redesign: an enlarged native photograph, annotated scene context, a four-step Observe / Measure / Predict / Compare demonstration, a research page and collaboration links. The annotated context JPEG is an earlier illustration, explicitly captioned; the complete calibrated native frame remains a separate download. The demonstration uses full-precision canonical coordinates translated into the crop, with no fitting or rescoring in the browser. All research links and runtime assets are local, so the site works offline. The original supplied redesign remains unchanged outside this repository.
 
 Make future site edits here. The previous site-v01 folder remains a preserved working snapshot; there is no automatic synchronization between the two copies.
 
@@ -43,7 +45,7 @@ npx playwright install chromium firefox
 npm test
 ```
 
-The test runner starts and stops its own loopback server on port 8767. It checks Chromium and Firefox at desktop/tablet widths and at 360, 430 and 320 px, including stacked native-size mobile figures, keyboard/touch prediction controls, static fallback, clipboard states, every local link and every public file's HTTP hash. Runtime requests outside the local server are blocked. Set `SOL3556_TEST_PORT` to change the test port.
+The test runner starts and stops its own loopback server on port 8767. It checks Chromium and Firefox at desktop/tablet widths and at 360, 430 and 320 px, including mobile introduction/photo order, all four demonstration steps, six anchors and eighteen withheld observations, full-precision overlay coordinates, keyboard/touch controls, static fallback, every local link and every public file's HTTP hash. Runtime requests outside the local server are blocked. Set `SOL3556_TEST_PORT` to change the test port.
 
 ## Regenerate measurement assets
 
@@ -60,6 +62,8 @@ python tools/verify_bundle.py
 On Linux/macOS, use `.venv/bin/python`. Package installation requires package access or a populated package cache. Reproduction itself reads the bundled unchanged ZIP and runs offline in temporary staging. Browser binaries are installed developer dependencies, not files copied from the original workspace.
 
 Check mode is the default and does not change the public files. It regenerates native/cropped images, context image, comparison figure and prediction data; compares the canonical values and coordinates within 1e-10 native pixels; and records the result under `qa/`. The source test also perturbs withheld observations and checks that the registration centre remains unchanged.
+
+`assets/geometry-display.js` is generated from `assets/prediction.json` so the four-step display also works when opening the HTML directly. To rebuild only that display file, run `python tools/build_geometry_display.py --write`; omit `--write` to check it. Full asset regeneration also verifies or refreshes this file. The builder translates source coordinates by the crop origin and preserves their full precision.
 
 `--write` explicitly replaces regenerated presentation assets after the canonical checks pass. It never edits or repackages the frozen archive. The new export-command metadata identifies this local tool; the original copied prediction JSON retains its historical export command until explicitly regenerated.
 
