@@ -71,6 +71,9 @@ try{
       await checkDemo(page);
       if(width<=720){const intro=await page.locator('.intro-head').boundingBox(),photo=await page.locator('.hero-visual').boundingBox(),body=await page.locator('.intro-body').boundingBox();assert.ok(photo.y>=intro.y+intro.height-1&&body.y>=photo.y+photo.height-1,'Mobile introduction/photo/body order');}
      }else{
+      const scale=await page.locator('#measurement-scale').innerText();
+      for(const term of ['RMS = sqrt(sum(d_i','74 microradians','3.957','89.478','12.748','0.52%','0.111','0.061','maximum deviation','source-pixel results remain authoritative'])assert.ok(scale.includes(term),term);
+      assert.equal(await page.locator('#measurement-scale a[href^="https://doi.org/"]').count(),2);
       const text=await page.locator('main').innerText();assert.ok(text.includes('0.3788')&&text.includes('0.2084'));assert.ok(await page.locator('a[data-resource]').count()>5);
       for(const[family,metrics]of Object.entries(regional.families))for(const key of ['rms_px','maximum_absolute_error_px'])assert.equal(await page.locator(`[data-regional="${family}-${key}"]`).textContent(),metrics[key].toFixed(4));
       assert.equal(await page.locator('a[href$="reconciliation.pdf"]').count(),0);

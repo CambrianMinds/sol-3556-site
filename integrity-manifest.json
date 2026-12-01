@@ -53,8 +53,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 12802,
-      "sha256": "f8c7ccb881dd46738666fd62d1d73d3587717ccfe3e8a497fd01cee23c73ed74"
+      "bytes": 12924,
+      "sha256": "e823e186a690bf325ca4e6042b4e16a19301e208317b894c466c382e6df9d012"
     },
     {
       "path": "public/resource-manifest.json",
@@ -108,8 +108,8 @@
     },
     {
       "path": "public/review/index.html",
-      "bytes": 10006,
-      "sha256": "2be27dff17feae9a9f72bc2e174ed9aeae5dbd9523543152587a0e252e59ab70"
+      "bytes": 13467,
+      "sha256": "d150d8873138318c644c587873cbc62dc01107a2d0a42a250adbcc6120a765c2"
     },
     {
       "path": "public/site.js",
@@ -118,8 +118,8 @@
     },
     {
       "path": "public/style.css",
-      "bytes": 16931,
-      "sha256": "c59e9b35ed1875a34ef931c6c345e7ac94422aa43f653259893be9d1da2e366e"
+      "bytes": 17313,
+      "sha256": "d4fc0b9e20978ab2a85082b1f9e7a46a6cb06c03f78706049ebb26f456cff6bc"
     }
   ]
 }
