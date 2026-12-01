@@ -6,3 +6,6 @@
 
 [build.environment]
   NPM_FLAGS = "--omit=dev --ignore-scripts"
+
+[build.processing]
+  skip_processing = true

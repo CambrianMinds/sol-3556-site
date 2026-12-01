@@ -42,6 +42,7 @@ try{
       assert.equal(await page.locator('[data-layer=prediction]').isVisible(),false);
       await page.getByRole('button',{name:'2. Reveal prediction',exact:true}).click();assert.equal(await page.locator('[data-layer=prediction]').isVisible(),true);assert.equal(await page.locator('[data-layer=withheld]').isVisible(),false);
       await page.getByRole('button',{name:'3. Reveal observations',exact:true}).focus();await page.keyboard.press('Enter');assert.equal(await page.locator('[data-layer=withheld]').isVisible(),true);
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,`${name}/${width}: residual plot overflow`);
       await page.locator('#show-overlay').uncheck();assert.equal(await page.locator('[data-layer=all]').isVisible(),false);
       await page.getByRole('button',{name:'Reset',exact:true}).click();assert.equal(await page.locator('.experiment').getAttribute('data-step'),'0');
      }else{

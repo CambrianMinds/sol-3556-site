@@ -4,7 +4,7 @@ This folder contains the current Sol 3556 draft, its downloads, its own tests an
 
 Make future site edits here. The previous site-v01 folder remains a preserved working snapshot; there is no automatic synchronization between the two copies.
 
-Public source repository: https://github.com/CambrianMinds/sol-3556-site. Netlify deployment settings and instructions are in [NETLIFY.md](NETLIFY.md). The publish directory is `public/`; no build command is required. This repository has not yet been deployed to Netlify.
+Public source repository: https://github.com/CambrianMinds/sol-3556-site. Live site: https://sol-3556.netlify.app. Netlify deployment settings and instructions are in [NETLIFY.md](NETLIFY.md). The publish directory is `public/`; no build command is required.
 
 ## Preview
 
@@ -16,7 +16,7 @@ python tools/serve.py
 
 Open **http://127.0.0.1:8766**. Python 3.12 is installed on the delivery computer. Serving uses only Python's standard library; Node and scientific packages are unnecessary for normal viewing. The server binds only to loopback and serves only `public/`. `/review/` is the technical pathway.
 
-The public directory is the complete static distribution. Its archive, paper and other downloads are local files; no deployment, CDN, account or external font service is needed. Keep this directory's contents together when copying it to a static host. Nothing has been deployed.
+The public directory is the complete static distribution. Its archive, paper and other downloads are local files; no deployment, CDN, account or external font service is needed for local viewing. Keep this directory's contents together when copying it to a static host.
 
 Some unchanged scientific documents describe commands and paths from the historical research checkout. Use the standalone commands below for this folder; the frozen archive also contains its own extraction/recomputation instructions.
 

@@ -2,9 +2,21 @@
 
 The site is static and already assembled in `public/`. The root `netlify.toml` sets the publish directory and leaves the build command empty. There are no runtime environment variables, API keys, functions or external font dependencies.
 
-The configuration omits developer dependencies and install scripts during Netlify's npm installation. Browser testing dependencies are installed locally with the documented `npm ci` command; they are not needed to serve the published files.
+The configuration omits developer dependencies and install scripts during Netlify's npm installation and disables asset post-processing to preserve the public files' exact bytes. Browser testing dependencies are installed locally with the documented `npm ci` command; they are not needed to serve the published files.
 
-## Connect the GitHub repository
+## Current deployment
+
+Production: https://sol-3556.netlify.app. Netlify project `sol-3556` belongs to `cambrianminds` and was created and deployed through the Netlify CLI on November 30, 2026. Git continuous deployment is not connected; pushing to GitHub alone does not deploy this site.
+
+From this repository, after verification, deploy an approved update with:
+
+```powershell
+netlify deploy --prod --dir public --no-build
+```
+
+The local checkout is linked to project `17927eb8-a32f-497d-b5bf-2eca304bbddd`. For a fresh checkout, run `netlify link --id 17927eb8-a32f-497d-b5bf-2eca304bbddd` first.
+
+## Optional GitHub continuous deployment
 
 In Netlify, choose to import an existing project from GitHub and select **CambrianMinds/sol-3556-site**.
 
@@ -41,6 +53,6 @@ After an authorized deploy, check the main page, `/review/`, the three predictio
 a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d
 ```
 
-Netlify's local linking state belongs in `.netlify/`, which is ignored. It must not be committed. No Netlify site has been linked or deployed as part of this preparation.
+Netlify's local linking state belongs in `.netlify/`, which is ignored. It must not be committed.
 
 Reference: [Netlify file-based configuration](https://docs.netlify.com/build/configure-builds/file-based-configuration/).
