@@ -16,6 +16,8 @@ netlify deploy --prod --dir public --no-build
 
 The local checkout is linked to project `17927eb8-a32f-497d-b5bf-2eca304bbddd`. For a fresh checkout, run `netlify link --id 17927eb8-a32f-497d-b5bf-2eca304bbddd` first.
 
+The project's HTML Pretty URLs setting is disabled as well as the file-based post-processing settings. Manual CLI uploads use that project setting; preserve it to avoid rewriting HTML links and changing published file hashes.
+
 ## Optional GitHub continuous deployment
 
 In Netlify, choose to import an existing project from GitHub and select **CambrianMinds/sol-3556-site**.
