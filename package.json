@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "playwright": "1.65.1"
+  },
+  "name": "sol-3556-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "python tools/serve.py",
+    "test": "node tests/browser.mjs",
+    "verify": "python tools/verify_bundle.py"
+  }
+}

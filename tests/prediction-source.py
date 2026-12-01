@@ -1,0 +1,45 @@
+"""Verify presentation data against frozen source and registration inputs."""
+from pathlib import Path
+import hashlib,json,os,sys,tempfile,zipfile
+sys.dont_write_bytecode=True
+import numpy as np
+from PIL import Image
+ROOT=Path(__file__).resolve().parents[1]
+data=json.loads((ROOT/'public/assets/prediction.json').read_text())
+archive=ROOT/'public/resources/sol-3556-independent-review-2026-11-24.zip'
+assert hashlib.sha256(archive.read_bytes()).hexdigest()==data['provenance']['archive_sha256']
+with tempfile.TemporaryDirectory(prefix='sol3556-presentation-test-') as tmp:
+    with zipfile.ZipFile(archive) as z:z.extractall(tmp)
+    package=Path(tmp)/'sol-3556-independent-review-2026-11-24'
+    kit=package/'reproduction/reproducibility';work=kit/'runs/revision-final/workspace'
+    os.environ['CYLINDER_WORKSPACE']=str(work);sys.path.insert(0,str(kit))
+    from cylinder_suite.science import core,baseline
+    observations,shape,lum=core.load_data()
+    for rel,digest in data['provenance']['source_sha256'].items():assert hashlib.sha256((package/rel).read_bytes()).hexdigest()==digest,rel
+    anchors=[r['index'] for r in data['rear'] if r['membership']=='anchor'];held=[r['index'] for r in data['rear'] if r['membership']=='withheld']
+    assert anchors==[0,4,8,12,16,20] and len(held)==18 and set(anchors).isdisjoint(held)
+    assert sorted(anchors+held)==list(range(24))
+    for family in ['front','dorsal']:np.testing.assert_array_equal(observations[family]['xy'],data[family])
+    np.testing.assert_array_equal(observations['rear']['xy'],[r['observed_xy'] for r in data['rear']])
+    train=np.zeros(24,bool);train[anchors]=True
+    original=baseline.rear_registration(observations,shape,train,np.array(held))
+    assert original==data['registration']
+    # Perturb withheld input coordinates: the fitted rear centre must remain fixed.
+    changed={k:{n:v.copy() for n,v in row.items()} for k,row in observations.items()}
+    changed['rear']['xy'][held]+=np.array([5.,7.])
+    check=baseline.rear_registration(changed,shape,train,np.array(held))
+    np.testing.assert_allclose(check['center_xy'],original['center_xy'],atol=1e-12,rtol=0)
+    residuals=np.array([r['signed_residual_px'] for r in data['rear'] if r['membership']=='withheld'])
+    np.testing.assert_allclose(residuals,original['test_residuals_px'],atol=1e-12)
+    assert abs(np.sqrt(np.mean(residuals**2))-data['scores']['rear'])<1e-12
+    for row in data['rear']:
+        assert abs(np.linalg.norm(np.array(row['observed_xy'])-row['comparison_xy'])-abs(row['signed_residual_px']))<1e-10
+    lo,hi=data['display_transform']['low'],data['display_transform']['high']
+    native=np.uint8(np.clip((lum-lo)/(hi-lo),0,1)*255)
+    np.testing.assert_array_equal(native,np.asarray(Image.open(ROOT/'public/assets/native-drxx.png')))
+    x,y,w,h=data['crop_xywh'];np.testing.assert_array_equal(native[y:y+h,x:x+w],np.asarray(Image.open(ROOT/'public/assets/object-native.png')))
+    assert data['svg_image_origin_xy']==[-.5,-.5] and data['svg_viewbox']==[x-.5,y-.5,w,h]
+result=dict(passed=True,anchors=6,withheld=18,disjoint=True,withheld_perturbation_leaves_registration_unchanged=True,
+    canonical_coordinate_equality=True,score_reproduced=True,native_pixel_alignment=True,tolerance_px=1e-10)
+(ROOT/'qa/prediction-source-tests.json').write_text(json.dumps(result,indent=2)+'\n')
+print(json.dumps(result))

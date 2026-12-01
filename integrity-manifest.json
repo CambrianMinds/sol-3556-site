@@ -1,0 +1,125 @@
+{
+  "frozen_archive_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d",
+  "files": [
+    {
+      "path": "public/assets/context.webp",
+      "bytes": 240550,
+      "sha256": "f4eeb5bc92d8c06e29491dafc9d522342fb81c593fa81a115ee233bfe5f5cbcf"
+    },
+    {
+      "path": "public/assets/correspondence-figure.png",
+      "bytes": 39992,
+      "sha256": "b6d9ffea8a62ba4d26cdf58a24c3b5d3c8dbd19f0f360d65c024d041d2bd2c14"
+    },
+    {
+      "path": "public/assets/native-drxx.png",
+      "bytes": 1176894,
+      "sha256": "90ef1aff2f59915676e1ea342294b5e84ee14020ab4a127b896604250a1486b5"
+    },
+    {
+      "path": "public/assets/object-native.png",
+      "bytes": 7033,
+      "sha256": "013de8ece6a652eccf26173e086ac9d66fe5f262d3dbd5d8d6ee8d292c622de5"
+    },
+    {
+      "path": "public/assets/prediction.json",
+      "bytes": 31798,
+      "sha256": "7650ca6cbf4709add1d96b9364e2774396f834b4a4cc12dd36df79d7b4ea7606"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 10729,
+      "sha256": "a71d5e109de82da42d16096dcb614c5623937fd6889f5ed66dedd940100505e7"
+    },
+    {
+      "path": "public/prediction.js",
+      "bytes": 8361,
+      "sha256": "11fe059ced7697b1bdba17d9d088f7a919136aa15fcd1dbd7f2b23d674f4d72a"
+    },
+    {
+      "path": "public/resource-manifest.json",
+      "bytes": 4630,
+      "sha256": "281a89c897de9464ea591d9517138ede00dbb61bac3ceb7209f72cec31c02b09"
+    },
+    {
+      "path": "public/resources/CLAIM-INDEX.json",
+      "bytes": 14728,
+      "sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf"
+    },
+    {
+      "path": "public/resources/gate-diagnostics.png",
+      "bytes": 176234,
+      "sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1"
+    },
+    {
+      "path": "public/resources/local-verification.json",
+      "bytes": 721,
+      "sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e"
+    },
+    {
+      "path": "public/resources/martian-cylinder-technical-paper.pdf",
+      "bytes": 5213183,
+      "sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf"
+    },
+    {
+      "path": "public/resources/phase-v-failures.md",
+      "bytes": 3746,
+      "sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d"
+    },
+    {
+      "path": "public/resources/reconciliation.md",
+      "bytes": 11764,
+      "sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6"
+    },
+    {
+      "path": "public/resources/reconciliation.pdf",
+      "bytes": 569963,
+      "sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97"
+    },
+    {
+      "path": "public/resources/recovered-shadow-comparison.png",
+      "bytes": 231429,
+      "sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928"
+    },
+    {
+      "path": "public/resources/REVIEW-RESPONSE.md",
+      "bytes": 500,
+      "sha256": "68c00c5d6eceb6c6573bf38d71c4ad0177c55a2f8d3880419b08508d3a4f25f4"
+    },
+    {
+      "path": "public/resources/REVIEWER-BRIEF.pdf",
+      "bytes": 7048,
+      "sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8"
+    },
+    {
+      "path": "public/resources/sol-3556-independent-review-2026-11-24.zip",
+      "bytes": 21645717,
+      "sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d"
+    },
+    {
+      "path": "public/resources/sol-3556-independent-review-2026-11-24.zip.sha256",
+      "bytes": 110,
+      "sha256": "0ef4a1c449dc7020aa17e8b42add4818941efce8c754cd26197e4990c72cfd30"
+    },
+    {
+      "path": "public/resources/VERIFICATION-SUMMARY.md",
+      "bytes": 2428,
+      "sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114"
+    },
+    {
+      "path": "public/review/index.html",
+      "bytes": 10400,
+      "sha256": "998027fb073aa04cdd0b68a658c0df0e17bdedf129fc15015595dadc766fd415"
+    },
+    {
+      "path": "public/site.js",
+      "bytes": 1285,
+      "sha256": "4095f1db8aa5fc15f8a809e25872dbbb39b2152fa108c9d5cc207e6113e4a914"
+    },
+    {
+      "path": "public/style.css",
+      "bytes": 9865,
+      "sha256": "fb235e7b9242541adc7766080d02a0b95d2c484733e04e53e330fce80b86aa55"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+qa/*
+!qa/README.md
+regenerated/
+.netlify/
+.env
+.env.*
+!.env.example

@@ -1,0 +1,93 @@
+[
+  {
+    "source": "sol-3556-investigation-publication-revision/review/sol-3556-independent-review-2026-11-24.zip",
+    "target": "resources/sol-3556-independent-review-2026-11-24.zip",
+    "bytes": 21645717,
+    "source_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d",
+    "target_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d"
+  },
+  {
+    "source": "sol-3556-investigation-publication-revision/review/sol-3556-independent-review-2026-11-24.zip.sha256",
+    "target": "resources/sol-3556-independent-review-2026-11-24.zip.sha256",
+    "bytes": 110,
+    "source_sha256": "0ef4a1c449dc7020aa17e8b42add4818941efce8c754cd26197e4990c72cfd30",
+    "target_sha256": "0ef4a1c449dc7020aa17e8b42add4818941efce8c754cd26197e4990c72cfd30"
+  },
+  {
+    "source": "submission-2026-11-30/REVIEWER-BRIEF.pdf",
+    "target": "resources/REVIEWER-BRIEF.pdf",
+    "bytes": 7048,
+    "source_sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8",
+    "target_sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8"
+  },
+  {
+    "source": "submission-2026-11-30/VERIFICATION-SUMMARY.md",
+    "target": "resources/VERIFICATION-SUMMARY.md",
+    "bytes": 2428,
+    "source_sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114",
+    "target_sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114"
+  },
+  {
+    "source": "submission-2026-11-30/verification/submission-verification.json",
+    "target": "resources/local-verification.json",
+    "bytes": 721,
+    "source_sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e",
+    "target_sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/manuscript/martian-cylinder-technical-paper.pdf",
+    "target": "resources/martian-cylinder-technical-paper.pdf",
+    "bytes": 5213183,
+    "source_sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf",
+    "target_sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/reconciliation.pdf",
+    "target": "resources/reconciliation.pdf",
+    "bytes": 569963,
+    "source_sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97",
+    "target_sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/reconciliation.md",
+    "target": "resources/reconciliation.md",
+    "bytes": 11764,
+    "source_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6",
+    "target_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/phase-v-failures.md",
+    "target": "resources/phase-v-failures.md",
+    "bytes": 3746,
+    "source_sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d",
+    "target_sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/CLAIM-INDEX.json",
+    "target": "resources/CLAIM-INDEX.json",
+    "bytes": 14728,
+    "source_sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf",
+    "target_sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/REVIEW-RESPONSE.md",
+    "target": "resources/REVIEW-RESPONSE.md",
+    "bytes": 500,
+    "source_sha256": "68c00c5d6eceb6c6573bf38d71c4ad0177c55a2f8d3880419b08508d3a4f25f4",
+    "target_sha256": "68c00c5d6eceb6c6573bf38d71c4ad0177c55a2f8d3880419b08508d3a4f25f4"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/recovered-shadow-comparison.png",
+    "target": "resources/recovered-shadow-comparison.png",
+    "bytes": 231429,
+    "source_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928",
+    "target_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928"
+  },
+  {
+    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/gate-diagnostics.png",
+    "target": "resources/gate-diagnostics.png",
+    "bytes": 176234,
+    "source_sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1",
+    "target_sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1"
+  }
+]
