@@ -13,6 +13,7 @@ let serverLog='';server.stderr.on('data',b=>serverLog+=b.toString());
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const results=[],external=[];
 const canonical=JSON.parse(fs.readFileSync(path.join(ROOT,'public/assets/prediction.json')));
+const regional=JSON.parse(fs.readFileSync(path.join(ROOT,'public/assets/regional-holdouts.json')));
 const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-10,`${a} != ${b}`);
 
 async function checkDemo(page){
@@ -61,7 +62,12 @@ try{
      if(location==='/'){
       await checkDemo(page);
       if(width<=720){const intro=await page.locator('.intro-head').boundingBox(),photo=await page.locator('.hero-visual').boundingBox(),body=await page.locator('.intro-body').boundingBox();assert.ok(photo.y>=intro.y+intro.height-1&&body.y>=photo.y+photo.height-1,'Mobile introduction/photo/body order');}
-     }else{const text=await page.locator('main').innerText();assert.ok(text.includes('0.3788')&&text.includes('0.2084'));assert.ok(await page.locator('a[data-resource]').count()>5);}
+     }else{
+      const text=await page.locator('main').innerText();assert.ok(text.includes('0.3788')&&text.includes('0.2084'));assert.ok(await page.locator('a[data-resource]').count()>5);
+      for(const[family,metrics]of Object.entries(regional.families))for(const key of ['rms_px','maximum_absolute_error_px'])assert.equal(await page.locator(`[data-regional="${family}-${key}"]`).textContent(),metrics[key].toFixed(4));
+      assert.equal(await page.locator('a[href$="reconciliation.pdf"]').count(),0);
+      assert.equal(await page.locator('a[href$="physical-reconstruction-companion.pdf"]').count(),1);
+     }
      if([1440,430,360].includes(width)){
       if(location==='/')await page.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
       await page.evaluate(()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur();window.scrollTo({top:0,behavior:'instant'});});

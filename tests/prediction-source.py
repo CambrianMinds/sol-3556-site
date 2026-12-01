@@ -21,6 +21,16 @@ with tempfile.TemporaryDirectory(prefix='sol3556-presentation-test-') as tmp:
     with zipfile.ZipFile(archive) as z:z.extractall(tmp)
     package=Path(tmp)/'sol-3556-independent-review-2026-11-24'
     kit=package/'reproduction/reproducibility';work=kit/'runs/revision-final/workspace'
+    frozen=json.loads((work/'audit/predictive-validation/results.json').read_text())
+    regional=json.loads((ROOT/'public/assets/regional-holdouts.json').read_text())
+    assert regional['total_rms_px']==frozen['blocked_m1_prediction']['total_rms_px']
+    for family,count in [('front',35),('rear',24),('dorsal',26)]:
+        folds=[f['features'][family] for f in frozen['blocked_m1_prediction']['folds']]
+        assert sorted(i for f in folds for i in f['test_indices'])==list(range(count))
+        residuals=np.array([r for f in folds for r in f['test_residuals_px']])
+        assert regional['families'][family]['stations']==count
+        np.testing.assert_allclose(regional['families'][family]['rms_px'],np.sqrt(np.mean(residuals**2)),atol=1e-14,rtol=0)
+        assert regional['families'][family]['maximum_absolute_error_px']==float(np.max(np.abs(residuals)))
     os.environ['CYLINDER_WORKSPACE']=str(work);sys.path.insert(0,str(kit))
     from cylinder_suite.science import core,baseline
     observations,shape,lum=core.load_data()

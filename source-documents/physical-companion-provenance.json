@@ -1,0 +1,54 @@
+{
+  "run": "revision-final",
+  "run_fingerprint": "b11d21d5472aaedd55d73656982d71bd1d56e82351590d44448fc9d57c659d86",
+  "edition": "companion",
+  "publication_builder_sha256": "3ba77c558de9af9f080b9075f4a2da23bbf097f9dd9d76f71dcc9e5abdfb14d8",
+  "reconciliation_editorial_sha256": "2a7dd3645b22f777d492f3ba6f99073d56638b07ee2781613130739900f289fd",
+  "reconciliation_evidence_sha256": {
+    "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
+    "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
+    "audit/physical-reconstruction-reconciliation/recovered-two-way-comparison.json": "3eea3a2c3dde1a372015ac185587e69d15042324a93bcca9fad1efaae2843e96",
+    "reproducibility/runs/revision-final/workspace/audit/predictive-validation/results.json": "16e78eff2010772df56aff543227b108589b4a5816d8d33b1f3efdd52531261c"
+  },
+  "editorial_source_sha256": "88d4b3741b85a887d0575b81671a5980522a1a440727a5de9877ee525f1e9b42",
+  "figure_generator_sha256": "352c39f3488373880257b6ee24dfffc24852744066eaf0bcfdd1efe5ba6e6a57",
+  "tex_sha256": "5e8b105f42dffb323b021c8c26cb6651378c08c2d958a87de246ee6c8030d023",
+  "figures": [
+    {
+      "number": 1,
+      "title": "Constant-section and tapered completions",
+      "source": "workspace/audit/publication-revision/figures/physical-reconstructions.png",
+      "source_sha256": "c203d4aaf21082fced98765efb94b6c68acce5971a20623067af2aa41f688295",
+      "asset": "companion-figures/figure-01.png"
+    },
+    {
+      "number": 2,
+      "title": "Radius-ratio profiles",
+      "source": "workspace/audit/publication-revision/figures/parameter-identifiability.png",
+      "source_sha256": "98bb9c78a331c5c4287c9ad1b189af4d7776e86ee05567a6f42fd2710eda4b08",
+      "asset": "companion-figures/figure-02.png"
+    },
+    {
+      "number": 3,
+      "title": "Independent calibrated acquisitions",
+      "source": "workspace/audit/publication-revision/figures/independent-acquisitions.png",
+      "source_sha256": "ca01c2d12878f5b73c64c3ddd7d9e5dfd50692e1804d71d427a2d5d05b167641",
+      "asset": "companion-figures/figure-03.png"
+    },
+    {
+      "number": 4,
+      "title": "Matched cast-shadow reconstruction",
+      "source": "../../../audit/physical-reconstruction-reconciliation/recovered-shadow-comparison.png",
+      "source_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928",
+      "asset": "companion-figures/figure-04.png"
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "pages": 5,
+    "scientific_units_checked": 46,
+    "errors": [],
+    "source_document_sha256": "5925e37f1d746be5d58cc8b274a8c18731868cbba42592e4cd18f665f1d211f3",
+    "pdf_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
+  }
+}

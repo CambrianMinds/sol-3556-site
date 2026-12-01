@@ -1,0 +1,55 @@
+{
+  "run": "revision-final",
+  "run_fingerprint": "b11d21d5472aaedd55d73656982d71bd1d56e82351590d44448fc9d57c659d86",
+  "edition": "reconciled",
+  "publication_builder_sha256": "3ba77c558de9af9f080b9075f4a2da23bbf097f9dd9d76f71dcc9e5abdfb14d8",
+  "reconciliation_editorial_sha256": "2a7dd3645b22f777d492f3ba6f99073d56638b07ee2781613130739900f289fd",
+  "reconciliation_evidence_sha256": {
+    "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
+    "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
+    "audit/physical-reconstruction-reconciliation/recovered-two-way-comparison.json": "3eea3a2c3dde1a372015ac185587e69d15042324a93bcca9fad1efaae2843e96",
+    "reproducibility/runs/revision-final/workspace/audit/predictive-validation/results.json": "16e78eff2010772df56aff543227b108589b4a5816d8d33b1f3efdd52531261c",
+    "papers/build_guarded_figure.py": "11c7a13143d6da127200f7eacba18e888f799f510f04bf15a1015a979b0a7652"
+  },
+  "editorial_source_sha256": "88d4b3741b85a887d0575b81671a5980522a1a440727a5de9877ee525f1e9b42",
+  "figure_generator_sha256": "352c39f3488373880257b6ee24dfffc24852744066eaf0bcfdd1efe5ba6e6a57",
+  "tex_sha256": "359702a9a54f7943b252fa6ed3ac03083734cdf5ff6ad2e4212b2b89eb63be44",
+  "figures": [
+    {
+      "number": 1,
+      "title": "The candidate in its original scene",
+      "source": "figures/publication/scene-context.png",
+      "source_sha256": "af4ca317ebd975de8e610819181cacb43a70afcd7c2737fa80862fb1bc2f421d",
+      "asset": "revision-figures/figure-01.png"
+    },
+    {
+      "number": 2,
+      "title": "Native pixels and the three measured families",
+      "source": "figures/publication/native-and-families.png",
+      "source_sha256": "cb559e9862ecdacc9f2c04f49a5f3bf7849b5ac81cc3f1da610143725e46275e",
+      "asset": "revision-figures/figure-02.png"
+    },
+    {
+      "number": 3,
+      "title": "Frozen geometry predicts the rear arc",
+      "source": "figures/publication/rear-transfer.png",
+      "source_sha256": "f58b653d1f5da802f7677493cf7cdbbddb614e3b535eec6476d5f3a44deed3b6",
+      "asset": "revision-figures/figure-03.png"
+    },
+    {
+      "number": 4,
+      "title": "Guarded prediction design",
+      "source": "../../../papers/editorial-figures/guarded-prediction.png",
+      "source_sha256": "149b04ee77d1d9fa537cfa22e5604aa8bf223f0556802aee2503a698a31dd4af",
+      "asset": "revision-figures/figure-04.png"
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "pages": 6,
+    "scientific_units_checked": 51,
+    "errors": [],
+    "source_document_sha256": "21b77e9d67e2bbb80af81fbdabb0242418fea94e0560fd46dc9798a1f46fbf56",
+    "pdf_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
+  }
+}

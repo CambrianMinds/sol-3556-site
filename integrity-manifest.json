@@ -42,14 +42,19 @@
       "sha256": "7650ca6cbf4709add1d96b9364e2774396f834b4a4cc12dd36df79d7b4ea7606"
     },
     {
+      "path": "public/assets/regional-holdouts.json",
+      "bytes": 561,
+      "sha256": "9dd2d25a10d28ca8efa190cfac63cbd88eb295708fd29e93ac91208f5b17b7e9"
+    },
+    {
       "path": "public/index.html",
-      "bytes": 10644,
-      "sha256": "3c65744bc859f6c29d0e5c989ab5de0462b2ba5f394aa1b885c673b347d465d2"
+      "bytes": 10642,
+      "sha256": "c7f67f57a90f280d552fc40449359f139b4d28d9a19fa7d6c153342cc6f51014"
     },
     {
       "path": "public/resource-manifest.json",
-      "bytes": 3917,
-      "sha256": "8730d8e6452a969a3c6f33a726351e5f741aab2bc6185cd7f255f3c2538fbf28"
+      "bytes": 3113,
+      "sha256": "4f8dc78661e9193053af50ac82bbc399fd3621319610ee59fd5c91cc58a174de"
     },
     {
       "path": "public/resources/CLAIM-INDEX.json",
@@ -58,28 +63,18 @@
     },
     {
       "path": "public/resources/local-verification.json",
-      "bytes": 721,
-      "sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326"
+      "bytes": 317,
+      "sha256": "9ffcc833a1af1611772086b3bfac2d390cf419854356b0fd720f943804d221c8"
     },
     {
       "path": "public/resources/martian-cylinder-technical-paper.pdf",
-      "bytes": 4855584,
-      "sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace"
+      "bytes": 2817239,
+      "sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
     },
     {
-      "path": "public/resources/reconciliation.md",
-      "bytes": 11764,
-      "sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6"
-    },
-    {
-      "path": "public/resources/reconciliation.pdf",
-      "bytes": 569963,
-      "sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97"
-    },
-    {
-      "path": "public/resources/recovered-shadow-comparison.png",
-      "bytes": 231429,
-      "sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928"
+      "path": "public/resources/physical-reconstruction-companion.pdf",
+      "bytes": 1058628,
+      "sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
     },
     {
       "path": "public/resources/REVIEW-RESPONSE.md",
@@ -88,8 +83,8 @@
     },
     {
       "path": "public/resources/REVIEWER-BRIEF.pdf",
-      "bytes": 6766,
-      "sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542"
+      "bytes": 6661,
+      "sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be"
     },
     {
       "path": "public/resources/sol-3556-independent-review-2026-11-24.zip",
@@ -103,13 +98,13 @@
     },
     {
       "path": "public/resources/VERIFICATION-SUMMARY.md",
-      "bytes": 2660,
-      "sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0"
+      "bytes": 2283,
+      "sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51"
     },
     {
       "path": "public/review/index.html",
-      "bytes": 9301,
-      "sha256": "3a715740b5f88d4e6fd4ccabeb763e319d1f9785a9a948a45fdd9c36a752dfdc"
+      "bytes": 10006,
+      "sha256": "2be27dff17feae9a9f72bc2e174ed9aeae5dbd9523543152587a0e252e59ab70"
     },
     {
       "path": "public/site.js",

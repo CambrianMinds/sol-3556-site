@@ -1,16 +1,9 @@
 {
   "passed": true,
   "checked_at_utc": "2026-12-01T02:20:50.637965+00:00",
-  "commit": "cd013231668b650c2d5e8bb71ee7a961f3704ce8",
-  "branch": "master",
-  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
-  "platform": "Windows-11-10.0.26300-SP0",
   "archive_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d",
   "manifest_payload_files": 131,
-  "archive_file_entries": 132,
-  "manifest_self_excluded": true,
   "protected_review_tree_unchanged": true,
   "protected_files_checked": 171,
-  "numerical_or_document_mismatches": [],
-  "environment_note": "Reused existing project environment; no clean dependency installation performed."
+  "numerical_or_document_mismatches": []
 }

@@ -1,6 +1,6 @@
 # Sol 3556 standalone site
 
-This folder contains the current Sol 3556 site, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The original migration copied 24 public files; its immutable baseline remains in `bundle-manifest.json`. The redesigned distribution has 24 files, including the focused 14-page research edition and updated two-page reviewer brief of 30 November 2026. `integrity-manifest.json` identifies the current bytes.
+This folder contains the current Sol 3556 site, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The original migration copied 24 public files; its immutable baseline remains in `bundle-manifest.json`. The current distribution includes the focused boundary-measurement paper, the separate physical reconstruction companion and the reviewer brief. Document page counts and regional prediction summaries are updated by the research release exporter. `integrity-manifest.json` identifies the current bytes.
 
 The presentation follows the supplied Sol 3556 redesign: an enlarged native photograph, annotated scene context, a four-step Observe / Measure / Predict / Compare demonstration, a research page and collaboration links. The annotated context JPEG is an earlier illustration, explicitly captioned; the complete calibrated native frame remains a separate download. The demonstration uses full-precision canonical coordinates translated into the crop, with no fitting or rescoring in the browser. All research links and runtime assets are local, so the site works offline. The original supplied redesign remains unchanged outside this repository.
 
@@ -89,4 +89,14 @@ a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d
 
 Source imagery: NASA/JPL-Caltech/MSSS. Analysis, original code and figures: Justin Bogner/CambrianMinds. Code is MIT; manuscript and original figures are CC BY 4.0, as recorded by the frozen package. License notices are included at the project root. The authorized response address remains justinbogner@outlook.com.
 
-The public-repository recommendations concern a separate full-study research release. They are private preparation material, not part of this site's public resources. GitHub pushes update this public source repository; Netlify uses manual deployment as documented in `NETLIFY.md`.
+The public-repository recommendations concern a separate full-study research release. They are private preparation material, not part of this site's public resources. Research documents are maintained in the private martian-revision workspace and
+exported here through an explicit one-way allowlist. Website design stays maintained
+in this repository. Do not copy the private site-v01 snapshot over this site.
+
+Commit authoring changes in their owning repositories, then run
+`python scripts/release_publication.py --publish` from martian-revision. That command
+builds the current publications, exports approved resources, checks both repositories,
+pushes their master branches and deploys the verified public directory to Netlify.
+The default invocation compares only; --apply builds/exports/checks locally. See
+PUBLIC-RELEASE.md in the research workspace for prerequisites and failure recovery.
+GitHub pushes alone do not deploy this site. No Git continuous deployment is enabled.

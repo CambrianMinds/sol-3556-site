@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "title": "Curiosity Sol 3556: Coordinated Boundary Geometry",
+  "subtitle": "Boundary measurements and withheld prediction",
+  "owner": "Justin Bogner/CambrianMinds",
+  "image_credit": "NASA/JPL-Caltech/MSSS",
+  "product": "3556MR1025170721700585C00",
+  "license": "CC BY 4.0",
+  "cover_image": "figures/publication/candidate-cover.png",
+  "publication_role": "primary measurement article",
+  "blocks": [
+    {
+      "kind": "space",
+      "height": 10
+    },
+    {
+      "kind": "page_break"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Three boundaries. One predictive geometric relationship.",
+      "style": "lead",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Sol 3556 candidate presents a near curved rim, a partly exposed far arc and a straight upper boundary. Their coordinated geometry is the observation examined here: information measured at one boundary predicts observations at another.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Established projected result",
+          "RMS / native pixel"
+        ],
+        [
+          "Upper-boundary straightness",
+          "0.2422"
+        ],
+        [
+          "Common-section/common-axis joint fit",
+          "0.3788"
+        ],
+        [
+          "Six-anchor transfer / eighteen withheld",
+          "0.2084"
+        ],
+        [
+          "Guarded three-family prediction",
+          "0.7233"
+        ],
+        [
+          "Entire upper boundary withheld",
+          "1.9092"
+        ]
+      ],
+      "header": true
+    },
+    {
+      "kind": "paragraph",
+      "text": "The investigation asks whether these separately measured boundaries follow a shared image-plane geometry and whether that construction predicts withheld measurements. The primary results are the fitted coordinates and the prediction errors under explicitly stated information restrictions.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "1  Observation and data",
+      "style": "chapter",
+      "markup": false,
+      "key": "observation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The candidate occurs in Curiosity Mastcam-100 product 3556MR1025170721700585C00, acquired on Sol 3556, 7 August 2022. Original PDS radiometric arrays, labels and camera models anchor the analysis. The scene view locates the feature; enlarged views retain the original pixels.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "figure",
+      "path": "figures/publication/scene-context.png",
+      "title": "The candidate in its original scene",
+      "caption": "The outlined region locates the candidate within the original frame. Frame and close-up brightness stretches differ.",
+      "number": 1,
+      "maxheight": 360
+    },
+    {
+      "kind": "figure",
+      "path": "figures/publication/native-and-families.png",
+      "title": "Native pixels and the three measured families",
+      "caption": "Near-rim circles, far-arc squares and upper-boundary triangles identify measured transitions. Enlargement uses nearest-neighbour display.",
+      "number": 2,
+      "maxheight": 300
+    },
+    {
+      "kind": "paragraph",
+      "text": "Coordinates are zero-based subframe pixel centres, x increasing rightward and y downward. RMS is the square root of the mean squared point-to-curve distance, reported in original pixels. It measures agreement between observed coordinates and the geometric construction.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Two calibrated left-camera acquisitions independently show the feature and place it near four metres. Their image registration and projection details are provided in the physical reconstruction companion.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "2  Boundary measurements",
+      "style": "chapter",
+      "markup": false,
+      "key": "measurements"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The extraction follows the local brightness polarity of each boundary. The retained inventory comprises 35 near-rim, 24 far-arc and 26 upper-boundary stations. The nearby pebble exclusion and original rear-index selection are explicit. Adjacent samples are correlated measurements, not independent objects.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "All 85 station records retain native coordinates, local gradients, polarity, extraction uncertainty and source correspondence. The measurements describe visible brightness transitions. Their extraction does not require deciding which physical surfaces meet at the far junction.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rim localization uses a signed radial gradient and error-function transition fit; the upper boundary uses corresponding cross-edge profiles. Local errors supply fitting weights. Spatial correlation and the optical point-spread function mean that residual size alone is not a calibrated measurement uncertainty. The original station selection and extraction settings remain available for independent examination.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "3  Predictive image-plane geometry",
+      "style": "chapter",
+      "markup": false,
+      "key": "prediction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The common-section/common-axis image-plane model links both terminal arcs and the upper tangent with six parameters. It is more constrained than fitting an unrelated ellipse at each end: the sections share size, shape and orientation, while a common axis relates their placement and upper tangent.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The joint fit gives 0.3788 px RMS. In the rear-transfer experiment, near-rim geometry fixes section size, shape and orientation. Only translation is positioned with 6 rear anchors; the other 18 rear stations are predicted at 0.2084 px RMS.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "figure",
+      "path": "figures/publication/rear-transfer.png",
+      "title": "Frozen geometry predicts the rear arc",
+      "caption": "Measured near-rim points and the frozen near geometry are separate from the translated curve. Stars are six positioning anchors; open circles are the eighteen withheld rear observations. No size, shape or orientation refit uses the withheld points.",
+      "number": 3,
+      "maxheight": 330
+    },
+    {
+      "kind": "figure",
+      "path": "../../../papers/editorial-figures/guarded-prediction.png",
+      "title": "Guarded prediction design",
+      "caption": "Contiguous withheld blocks rotate through every station in each boundary family. Two neighbouring indices on either side are excluded from training. Each of five folds refits the model to the remaining observations before scoring the withheld blocks.",
+      "number": 4,
+      "maxheight": 250
+    },
+    {
+      "kind": "paragraph",
+      "text": "Regional withheld prediction",
+      "style": "heading",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The five-fold three-family protocol withholds one contiguous block in each family per fold and excludes two neighbouring indices on either side from training. Every station is withheld once. Pooling the 85 held-out residuals gives 0.7233 px RMS. The table separates the same residuals by boundary family; the maximum records the largest absolute held-out error in each family.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Withheld family",
+          "Stations / RMS / maximum, native px"
+        ],
+        [
+          "Near rim",
+          "35 / 0.8456 / 2.8146"
+        ],
+        [
+          "Far arc",
+          "24 / 0.5946 / 1.2911"
+        ],
+        [
+          "Upper boundary",
+          "26 / 0.6491 / 1.2904"
+        ]
+      ],
+      "header": true
+    },
+    {
+      "kind": "paragraph",
+      "text": "With the front/dorsal shape fixed, guarded contiguous rear holdouts give 0.2429 px RMS. Withholding the entire upper boundary and fitting only the two terminal arcs gives 1.9092 px RMS on that boundary. The latter removes its orientation information altogether and measures a different prediction task.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The transfer freezes the ellipse obtained from the front rim with its orientation constrained by the dorsal measurement. Rear anchors estimate only its two centre coordinates. Orthogonal withheld distances are evaluated against the frozen translated ellipse. This conditional transfer test is distinct from fitting the six-parameter joint model after withholding contiguous blocks. Complete fold indices and residual vectors are retained in predictive-validation/results.json.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "4  Findings and collaboration",
+      "style": "chapter",
+      "markup": false,
+      "key": "findings"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The significance of the feature lies in the relationship between its boundaries. The near rim, far arc and upper boundary admit a tightly constrained projected geometry, and the frozen transfer predicts observations excluded from its placement.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The result is a measurable relationship among separate image boundaries, supported by observations withheld from fitting or registration. The local rear-transfer result and the broader regional holdouts have different information budgets and should be read with their respective protocols. The visual resemblance to a manufactured cylinder motivated the investigation; this paper reports the measured geometry and its predictive performance.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Independent examination of the extraction, boundary selections and held-out scoring is welcome. Geological interpretation, physical reconstruction and additional imagery are open opportunities for collaboration. The accompanying physical reconstruction notes provide existing body-model and illumination calculations for readers pursuing those questions.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Evidence and reproducibility",
+      "style": "heading",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "The frozen November 24 research archive supplies measured stations, parameters, residuals, source scripts and a claim-to-evidence index. The current article and physical reconstruction companion are separate editorial editions. All original analyses and execution records remain preserved in the research archive; its historical manuscript is not the current paper.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research, measurements and analysis: Justin Bogner/CambrianMinds. Source imagery: NASA/JPL-Caltech/MSSS. Code: MIT; manuscript and original figures: CC BY 4.0. The November 13 manuscript and November 24 baseline are preserved separately from this revision. Earlier visual recognition and overlays are acknowledged in the archived manuscript; this work contributes reproducible quantitative measurement and prediction.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source record",
+      "style": "heading",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Primary data: NASA PDS Mastcam RDR product 3556MR1025170721700585C00 and the calibrated left products identified in the physical reconstruction companion. Instrument and calibration references retained from the original manuscript: Malin et al. (2017), doi:10.1002/2016EA000252; Bell et al. (2017), doi:10.1002/2016EA000219. Numerical results are derived from the packaged arrays and completed run records.",
+      "style": "body",
+      "markup": false
+    }
+  ],
+  "edition_label": "Focused research edition - 30 November 2026",
+  "source_evidence_sha256": {
+    "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
+    "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
+    "audit/physical-reconstruction-reconciliation/recovered-two-way-comparison.json": "3eea3a2c3dde1a372015ac185587e69d15042324a93bcca9fad1efaae2843e96",
+    "reproducibility/runs/revision-final/workspace/audit/predictive-validation/results.json": "16e78eff2010772df56aff543227b108589b4a5816d8d33b1f3efdd52531261c",
+    "papers/build_guarded_figure.py": "11c7a13143d6da127200f7eacba18e888f799f510f04bf15a1015a979b0a7652"
+  },
+  "content_sha256": "21b77e9d67e2bbb80af81fbdabb0242418fea94e0560fd46dc9798a1f46fbf56"
+}

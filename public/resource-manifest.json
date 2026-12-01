@@ -1,79 +1,72 @@
 [
   {
-    "source": "sol-3556-investigation-publication-revision/review/sol-3556-independent-review-2026-11-24.zip",
+    "source": "martian-cylinder-technical-paper",
+    "target": "resources/martian-cylinder-technical-paper.pdf",
+    "bytes": 2817239,
+    "source_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15",
+    "target_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
+  },
+  {
+    "source": "physical-reconstruction-companion",
+    "target": "resources/physical-reconstruction-companion.pdf",
+    "bytes": 1058628,
+    "source_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468",
+    "target_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
+  },
+  {
+    "source": "current-reviewer-brief",
+    "target": "resources/REVIEWER-BRIEF.pdf",
+    "bytes": 6661,
+    "source_sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be",
+    "target_sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be"
+  },
+  {
+    "source": "current-verification-summary",
+    "target": "resources/VERIFICATION-SUMMARY.md",
+    "bytes": 2283,
+    "source_sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51",
+    "target_sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51"
+  },
+  {
+    "source": "frozen-three-family-held-out-residuals",
+    "target": "assets/regional-holdouts.json",
+    "bytes": 561,
+    "source_sha256": "9dd2d25a10d28ca8efa190cfac63cbd88eb295708fd29e93ac91208f5b17b7e9",
+    "target_sha256": "9dd2d25a10d28ca8efa190cfac63cbd88eb295708fd29e93ac91208f5b17b7e9"
+  },
+  {
+    "source": "frozen-2026-11-24-archive",
     "target": "resources/sol-3556-independent-review-2026-11-24.zip",
     "bytes": 21645717,
     "source_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d",
     "target_sha256": "a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d"
   },
   {
-    "source": "sol-3556-investigation-publication-revision/review/sol-3556-independent-review-2026-11-24.zip.sha256",
+    "source": "original-archive-checksum",
     "target": "resources/sol-3556-independent-review-2026-11-24.zip.sha256",
     "bytes": 110,
     "source_sha256": "0ef4a1c449dc7020aa17e8b42add4818941efce8c754cd26197e4990c72cfd30",
     "target_sha256": "0ef4a1c449dc7020aa17e8b42add4818941efce8c754cd26197e4990c72cfd30"
   },
   {
-    "source": "submission-2026-11-30/REVIEWER-BRIEF.pdf",
-    "target": "resources/REVIEWER-BRIEF.pdf",
-    "bytes": 6766,
-    "source_sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542",
-    "target_sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542"
-  },
-  {
-    "source": "source-documents/VERIFICATION-SUMMARY.md",
-    "target": "resources/VERIFICATION-SUMMARY.md",
-    "bytes": 2660,
-    "source_sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0",
-    "target_sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0"
-  },
-  {
-    "source": "submission-2026-11-30/verification/submission-verification.json",
-    "target": "resources/local-verification.json",
-    "bytes": 721,
-    "source_sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326",
-    "target_sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326"
-  },
-  {
-    "source": "sol-3556-investigation-publication-revision/papers/martian-cylinder-technical-paper.pdf",
-    "target": "resources/martian-cylinder-technical-paper.pdf",
-    "bytes": 4855584,
-    "source_sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace",
-    "target_sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace"
-  },
-  {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/reconciliation.pdf",
-    "target": "resources/reconciliation.pdf",
-    "bytes": 569963,
-    "source_sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97",
-    "target_sha256": "b7e658e870995689291d5c9239c7f18d883f1a287d1364d84ff3ef39decc2d97"
-  },
-  {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/reconciliation.md",
-    "target": "resources/reconciliation.md",
-    "bytes": 11764,
-    "source_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6",
-    "target_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6"
-  },
-  {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/CLAIM-INDEX.json",
+    "source": "historical-archive/CLAIM-INDEX.json",
     "target": "resources/CLAIM-INDEX.json",
     "bytes": 14728,
     "source_sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf",
     "target_sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf"
   },
   {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/REVIEW-RESPONSE.md",
+    "source": "historical-archive/REVIEW-RESPONSE.md",
     "target": "resources/REVIEW-RESPONSE.md",
     "bytes": 500,
     "source_sha256": "68c00c5d6eceb6c6573bf38d71c4ad0177c55a2f8d3880419b08508d3a4f25f4",
     "target_sha256": "68c00c5d6eceb6c6573bf38d71c4ad0177c55a2f8d3880419b08508d3a4f25f4"
   },
   {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/recovered-shadow-comparison.png",
-    "target": "resources/recovered-shadow-comparison.png",
-    "bytes": 231429,
-    "source_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928",
-    "target_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928"
+    "source": "historical-computational-verification",
+    "target": "resources/local-verification.json",
+    "bytes": 317,
+    "source_sha256": "9ffcc833a1af1611772086b3bfac2d390cf419854356b0fd720f943804d221c8",
+    "target_sha256": "9ffcc833a1af1611772086b3bfac2d390cf419854356b0fd720f943804d221c8"
   }
 ]

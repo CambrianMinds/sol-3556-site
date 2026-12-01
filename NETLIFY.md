@@ -18,22 +18,21 @@ The local checkout is linked to project `17927eb8-a32f-497d-b5bf-2eca304bbddd`. 
 
 The project's HTML Pretty URLs setting is disabled as well as the file-based post-processing settings. Manual CLI uploads use that project setting; preserve it to avoid rewriting HTML links and changing published file hashes.
 
-## Optional GitHub continuous deployment
+## Verified research release
 
-In Netlify, choose to import an existing project from GitHub and select **CambrianMinds/sol-3556-site**.
+The selected workflow is an explicit one-command release. Commit intended authoring
+changes in each owning repository, then run from the private martian-revision workspace:
 
-Use these settings:
+```powershell
+python scripts/release_publication.py --publish
+```
 
-| Setting | Value |
-|---|---|
-| Production branch | `master` |
-| Base directory | Repository root; leave blank |
-| Build command | Leave blank |
-| Publish directory | `public` |
-
-The committed configuration supplies the build settings. The website has real `index.html` files at `/` and `/review/`; no single-page-app fallback redirect is needed. Publish only `public/`, rather than the entire repository: tools, developer dependencies, source documents and QA are not website resources.
-
-Connecting and confirming the initial deploy will publish the site. With Git continuous deployment connected, subsequent pushes to `master` can trigger a production deploy. Repository creation and configuration preparation do not themselves create or deploy a Netlify project.
+This builds publications, exports an approved allowlist, checks source data and
+browsers, pushes both repositories and deploys this existing project. It then compares
+all served files against integrity-manifest.json. It never copies the private website
+snapshot over the maintained design. Run without flags for a comparison, --apply for
+local build/export/checks, or --verify-live to check production alone. Release records
+stay in the private workspace's publication-qa directory. Credentials stay outside Git.
 
 ## Manual upload option
 
@@ -49,7 +48,7 @@ npm ci --ignore-scripts
 npm test
 ```
 
-After an authorized deploy, check the main page, `/review/`, the three prediction steps, mobile image stacking, checksum copying and the research ZIP download. The archive must remain 21,645,717 bytes with SHA-256:
+After an authorized deploy, check the main page, `/review/`, all four demonstration steps, mobile image stacking, current paper and companion links and the research ZIP download. The archive must remain 21,645,717 bytes with SHA-256:
 
 ```text
 a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d

@@ -1,0 +1,21 @@
+{
+  "protocol": "five contiguous folds per family; two neighbouring indices excluded from training",
+  "total_rms_px": 0.7232999715846828,
+  "families": {
+    "front": {
+      "stations": 35,
+      "rms_px": 0.8456331216282361,
+      "maximum_absolute_error_px": 2.8146006397822996
+    },
+    "rear": {
+      "stations": 24,
+      "rms_px": 0.5945904682273505,
+      "maximum_absolute_error_px": 1.291106031788623
+    },
+    "dorsal": {
+      "stations": 26,
+      "rms_px": 0.6491294817038712,
+      "maximum_absolute_error_px": 1.2903530136659676
+    }
+  }
+}

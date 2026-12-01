@@ -28,13 +28,13 @@ The **guarded three-family prediction, 0.7233 px RMS**, splits each family's ord
 
 <!-- PAGEBREAK -->
 
-## Physical comparisons
+## Regional prediction and collaboration
 
-**Body geometry.** The manuscript compares constant-section and tapered bodies under explicit far-junction assignments. Oblique terminal cuts admit a competitive constant-radius body. These comparisons distinguish the measured projected relationship from the physical completions that can reproduce it.
+The guarded three-family test scores each of the 85 stations once. Pooling the recorded residuals separately gives **0.8456 px RMS for the near rim**, **0.5946 px for the far arc** and **0.6491 px for the upper boundary**. The largest absolute held-out errors are 2.8146, 1.2911 and 1.2904 px respectively. These results describe regional prediction under the stated five-fold protocol; the six-anchor transfer is a separate test.
 
-**Shadow comparison.** At 85 DN, the historical front-rim projection gives **1.049 native image pixels RMS** at a fitted receiver rotation of **32.82 degrees**, versus **6.746 px** for the flat receiver. On the same 36 columns, seven revised bodies also fit below one pixel after fitting one receiver rotation for each. The comparison uses image registration between the DRXX geometry and DRCL shadow profiles; receiver orientation is fitted.
+The primary paper concerns boundary measurements and predictive geometry. The separate **physical reconstruction companion** collects existing body-model, independent-image and shadow calculations for readers pursuing physical interpretation.
 
-**Camera correspondence.** The registered shadow comparison has **0.1997 px RMS across 81 withheld surrounding-image matches**. Literal camera-label transfer at the historical nominal range differs by **12.748 px** at the front centre. The shadow scores describe the registered image comparison. The technical records retain the camera-label and registration calculations.
+Contributions from geology, planetary imaging, photogrammetry and related fields are welcome. The coordinated boundaries provide a specific measured configuration for others to examine and interpret.
 
 ## Access and reproduction
 
@@ -47,7 +47,7 @@ python -m venv .venv
 .venv/Scripts/python.exe verify_review.py --recompute
 ```
 
-Python 3.12 is the recorded runtime; use .venv/bin/python on Linux/macOS. Installing dependencies needs package access; calculations run offline in temporary copies. The local Windows/Python 3.12.7 rerun matched the recorded central values and nine shadow fits, and passed eight geometry controls. All 25 locked dependency versions matched; a clean installation and second-platform run were not performed.
+Python 3.12 is the recorded runtime; use .venv/bin/python on Linux/macOS. Installing dependencies needs package access; calculations run offline in temporary copies. The local Windows/Python 3.12.7 rerun matched the recorded central values in the frozen archive. All 25 locked dependency versions matched; a clean installation and second-platform run were not performed.
 
 **Review status, 30 November 2026:** no external independent review has occurred. Local computational reproduction is recorded separately.
 
