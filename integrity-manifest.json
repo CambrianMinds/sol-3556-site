@@ -28,8 +28,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 10729,
-      "sha256": "a71d5e109de82da42d16096dcb614c5623937fd6889f5ed66dedd940100505e7"
+      "bytes": 10712,
+      "sha256": "08f415eeccd5fd7750018f7ab202100ad162694e78fbacbf681f16db0be534f3"
     },
     {
       "path": "public/prediction.js",
@@ -38,8 +38,8 @@
     },
     {
       "path": "public/resource-manifest.json",
-      "bytes": 4630,
-      "sha256": "281a89c897de9464ea591d9517138ede00dbb61bac3ceb7209f72cec31c02b09"
+      "bytes": 3917,
+      "sha256": "8730d8e6452a969a3c6f33a726351e5f741aab2bc6185cd7f255f3c2538fbf28"
     },
     {
       "path": "public/resources/CLAIM-INDEX.json",
@@ -47,24 +47,14 @@
       "sha256": "525384cde10d69e3e721989d72f3d27c8f675e33f8ad0cab728cf1e6b809d3bf"
     },
     {
-      "path": "public/resources/gate-diagnostics.png",
-      "bytes": 176234,
-      "sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1"
-    },
-    {
       "path": "public/resources/local-verification.json",
       "bytes": 721,
-      "sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e"
+      "sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326"
     },
     {
       "path": "public/resources/martian-cylinder-technical-paper.pdf",
-      "bytes": 5213183,
-      "sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf"
-    },
-    {
-      "path": "public/resources/phase-v-failures.md",
-      "bytes": 3746,
-      "sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d"
+      "bytes": 4855584,
+      "sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace"
     },
     {
       "path": "public/resources/reconciliation.md",
@@ -88,8 +78,8 @@
     },
     {
       "path": "public/resources/REVIEWER-BRIEF.pdf",
-      "bytes": 7048,
-      "sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8"
+      "bytes": 6766,
+      "sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542"
     },
     {
       "path": "public/resources/sol-3556-independent-review-2026-11-24.zip",
@@ -103,13 +93,13 @@
     },
     {
       "path": "public/resources/VERIFICATION-SUMMARY.md",
-      "bytes": 2428,
-      "sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114"
+      "bytes": 2660,
+      "sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0"
     },
     {
       "path": "public/review/index.html",
-      "bytes": 10400,
-      "sha256": "998027fb073aa04cdd0b68a658c0df0e17bdedf129fc15015595dadc766fd415"
+      "bytes": 9057,
+      "sha256": "512af7505cda001827800ec638e1b194157b69a2cdca8ebfb1e71b82f5097b28"
     },
     {
       "path": "public/site.js",

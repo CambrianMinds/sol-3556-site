@@ -16,30 +16,30 @@
   {
     "source": "submission-2026-11-30/REVIEWER-BRIEF.pdf",
     "target": "resources/REVIEWER-BRIEF.pdf",
-    "bytes": 7048,
-    "source_sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8",
-    "target_sha256": "ab4cad871ab923755e2bbf0d0b4714ac5ec12498e1f16794c9d14acb1a0286e8"
+    "bytes": 6766,
+    "source_sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542",
+    "target_sha256": "7063574fb7b22c8d9f874a63b437bc8354eadd72900d5b143e7a0968d2a39542"
   },
   {
-    "source": "submission-2026-11-30/VERIFICATION-SUMMARY.md",
+    "source": "source-documents/VERIFICATION-SUMMARY.md",
     "target": "resources/VERIFICATION-SUMMARY.md",
-    "bytes": 2428,
-    "source_sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114",
-    "target_sha256": "0b5fc3aa7def3a72dc8edc841a8e3b50082bf7c9de2e32539abe5f811658b114"
+    "bytes": 2660,
+    "source_sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0",
+    "target_sha256": "bcc2683d38f9d86934ed89bd19cc9cdb1f0fb05c988e3aac669929eb690ee2e0"
   },
   {
     "source": "submission-2026-11-30/verification/submission-verification.json",
     "target": "resources/local-verification.json",
     "bytes": 721,
-    "source_sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e",
-    "target_sha256": "fb41c8f66d34f81ef1f3875a20d17ed83e74aff6d686b2907df951695cdfe40e"
+    "source_sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326",
+    "target_sha256": "794c0c4678fa0f80f7589de0979f495b12c72b60e64f51c31c7b49fafeae5326"
   },
   {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/manuscript/martian-cylinder-technical-paper.pdf",
+    "source": "sol-3556-investigation-publication-revision/papers/martian-cylinder-technical-paper.pdf",
     "target": "resources/martian-cylinder-technical-paper.pdf",
-    "bytes": 5213183,
-    "source_sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf",
-    "target_sha256": "5efe3ef46e00d14e39c2869bcd8564e0db27ab7563ea5be46f1aa1f0c3604cbf"
+    "bytes": 4855584,
+    "source_sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace",
+    "target_sha256": "8a8e51dd36f751d03059864af5185df161703658fefbce4f7e5aa40ee17fbace"
   },
   {
     "source": "sol-3556-independent-review-2026-11-24.zip!/technical/reconciliation.pdf",
@@ -54,13 +54,6 @@
     "bytes": 11764,
     "source_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6",
     "target_sha256": "a97ea6cdde7224d9948099245b544636246310f43cd78ccb0e141fb33024a9a6"
-  },
-  {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/phase-v-failures.md",
-    "target": "resources/phase-v-failures.md",
-    "bytes": 3746,
-    "source_sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d",
-    "target_sha256": "98542704736bf0325c1b9feb541a80f427f8a6f19909da3fa15f50c825ab2d8d"
   },
   {
     "source": "sol-3556-independent-review-2026-11-24.zip!/CLAIM-INDEX.json",
@@ -82,12 +75,5 @@
     "bytes": 231429,
     "source_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928",
     "target_sha256": "29ee9e28538540aaa04aa828be64919020e2c1e24716fe16917a5529efbca928"
-  },
-  {
-    "source": "sol-3556-independent-review-2026-11-24.zip!/technical/gate-diagnostics.png",
-    "target": "resources/gate-diagnostics.png",
-    "bytes": 176234,
-    "source_sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1",
-    "target_sha256": "ac1e5fe0a70a5a589ba940bc370877dc178a07fca9d1cfec68481068732414e1"
   }
 ]

@@ -28,19 +28,17 @@ The **guarded three-family prediction, 0.7233 px RMS**, splits each family's ord
 
 <!-- PAGEBREAK -->
 
-## Open physical reconstruction questions
+## Physical comparisons
 
-**Camera transfer.** Literal transfer using the DRCL CAHV and DRXX CAHVOR labels and historical nominal range differs from local correspondence by **12.748 px** at the historical front centre. Which transformation is justified, and what explains the discrepancy in camera centres, frames or range? See technical/reconciliation.md, section 2, and the camera-transfer claim-index entries.
+**Body geometry.** The manuscript compares constant-section and tapered bodies under explicit far-junction assignments. Oblique terminal cuts admit a competitive constant-radius body. These comparisons distinguish the measured projected relationship from the physical completions that can reproduce it.
 
-**Lower boundary.** Is the selected diagonal a body/terrain contact or foreground occlusion? Contact equality and an occluding lip impose different depth constraints. Its ownership remains unresolved. See reconciliation section 3.
+**Shadow comparison.** At 85 DN, the historical front-rim projection gives **1.049 native image pixels RMS** at a fitted receiver rotation of **32.82 degrees**, versus **6.746 px** for the flat receiver. On the same 36 columns, seven revised bodies also fit below one pixel after fitting one receiver rotation for each. The comparison uses image registration between the DRXX geometry and DRCL shadow profiles; receiver orientation is fitted.
 
-**Joint scene constraints.** The **28 Phase V configurations** did not jointly satisfy contact, visibility and finite-support gates under their tested assumptions. Which boundary assignments or scene constraints explain these outcomes? The per-configuration table is technical/phase-v-failures.md; the numerical decomposition is reproduction/audit/physical-reconstruction-reconciliation/phase-v-failures.json.
-
-**Shadow and complete scene.** Nine historical shadow fits reproduce: at 85 DN, the fitted receiver rotation of 32.82 degrees gives 1.049 native image pixels RMS, versus 6.746 px for the flat receiver. On the same 36 columns, seven revised bodies also fit below one pixel after receiver rotation is fitted. Which independent terrain and camera constraints would establish a single boundary, contact, shadow and radiance reconstruction? A complete scene remains open; the historical executable defines a front rim and receiver rather than finite length and rear cap. See reconciliation sections 4-6 for the comparisons and fitted assumptions.
+**Camera correspondence.** The registered shadow comparison has **0.1997 px RMS across 81 withheld surrounding-image matches**. Literal camera-label transfer at the historical nominal range differs by **12.748 px** at the front centre. The shadow scores describe the registered image comparison. The technical records retain the camera-label and registration calculations.
 
 ## Access and reproduction
 
-Research edition: sol-3556-independent-review-2026-11-24.zip, **21,645,717 bytes**, 131 manifest-listed payload files plus the manifest. SHA-256 is in the accompanying original checksum file and verification summary. Retain the ZIP and extract a working copy. Read the manuscript, CLAIM-INDEX.json and technical/reconciliation.pdf. From the extracted top-level directory:
+The accompanying manuscript is the **focused research edition of 30 November 2026**. The historical research archive is sol-3556-independent-review-2026-11-24.zip, **21,645,717 bytes**, 131 manifest-listed payload files plus the manifest. It preserves the earlier manuscript and complete technical records. SHA-256 is in the accompanying original checksum file and verification summary. Retain the ZIP and extract a working copy. Use CLAIM-INDEX.json to locate the calculations. From the extracted top-level directory:
 
 ```powershell
 python verify_review.py
@@ -49,7 +47,7 @@ python -m venv .venv
 .venv/Scripts/python.exe verify_review.py --recompute
 ```
 
-Python 3.12 is the recorded runtime; use .venv/bin/python on Linux/macOS. Installing dependencies needs package access; calculations run offline in temporary copies. The fresh local Windows/Python 3.12.7 rerun matched the recorded central values, nine shadow fits and 28 Phase V cases, and passed eight geometry controls. All 25 locked dependency versions matched; a clean installation and second-platform run were not performed.
+Python 3.12 is the recorded runtime; use .venv/bin/python on Linux/macOS. Installing dependencies needs package access; calculations run offline in temporary copies. The local Windows/Python 3.12.7 rerun matched the recorded central values and nine shadow fits, and passed eight geometry controls. All 25 locked dependency versions matched; a clean installation and second-platform run were not performed.
 
 **Review status, 30 November 2026:** no external independent review has occurred. Local computational reproduction is recorded separately.
 

@@ -1,6 +1,6 @@
 # Sol 3556 standalone site
 
-This folder contains the current Sol 3556 draft, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The pages and all 24 public files were copied byte-for-byte from the latest working site, including the uncommitted mobile fix. The original research workspace remains unchanged.
+This folder contains the current Sol 3556 site, its downloads, its own tests and tools, and the locked dependencies needed to regenerate the measurement assets. The original migration copied 24 public files; its immutable baseline remains in `bundle-manifest.json`. The current distribution has 22 files, including the focused 14-page research edition and updated two-page reviewer brief of 30 November 2026. `integrity-manifest.json` identifies the current bytes.
 
 Make future site edits here. The previous site-v01 folder remains a preserved working snapshot; there is no automatic synchronization between the two copies.
 
@@ -26,7 +26,8 @@ Some unchanged scientific documents describe commands and paths from the histori
 - `tools/`: local server, integrity checks and regeneration from the included frozen archive.
 - `tests/`: browser acceptance and canonical source checks.
 - `source-documents/`: editable current reviewer brief and verification summary, outside the served directory.
-- `bundle-manifest.json`: original copy identity for all 24 public files.
+- `bundle-manifest.json`: immutable original migration baseline for 24 public files.
+- `integrity-manifest.json`: current reviewed public-file inventory and hashes.
 - `requirements.lock`: the original frozen package's 25 pinned Python dependencies.
 - `qa/`: generated check records and screenshots; not served and normally excluded from source control.
 
@@ -84,4 +85,4 @@ a935946965fc7107b941192953abdcd12c8089598b46b5005f177f59f9dda35d
 
 Source imagery: NASA/JPL-Caltech/MSSS. Analysis, original code and figures: Justin Bogner/CambrianMinds. Code is MIT; manuscript and original figures are CC BY 4.0, as recorded by the frozen package. License notices are included at the project root. The authorized response address remains justinbogner@outlook.com.
 
-This is a local draft. The public-repository recommendations are a separate private review deliverable, not part of this site's public resources.
+The public-repository recommendations concern a separate full-study research release. They are private preparation material, not part of this site's public resources. GitHub pushes update this public source repository; Netlify uses manual deployment as documented in `NETLIFY.md`.

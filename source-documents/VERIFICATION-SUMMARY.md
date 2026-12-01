@@ -4,6 +4,8 @@ Checked 30 November 2026. The research edition remains sol-3556-independent-revi
 
 **PASS: no numerical or document mismatch with the frozen release verification.**
 
+This record verifies the historical archive. The accompanying standalone manuscript is the focused editorial edition of 30 November; its current text, figure and PDF checks are recorded in source-documents/publication-verification.json in the public website source repository.
+
 | Check | Result |
 |---|---|
 | Archive | 21,645,717 bytes |
@@ -13,7 +15,6 @@ Checked 30 November 2026. The research edition remains sol-3556-independent-revi
 | Six-anchor prediction of 18 withheld observations | 0.2084405296075429 native image pixels RMS; difference 0.0 |
 | Guarded three-family prediction | 0.7232999715846828 native image pixels RMS; difference 0.0 |
 | Historical shadow fits | Nine reproduced; maximum reference difference 0 |
-| Phase V | All 28 configurations recomputed; recorded gate comparison passes |
 | Shared-column shadow comparison | Same eight scores on 36 common columns |
 | Geometry controls | Eight pass |
 | Frozen documents | Eight local links; PDF page counts 2 / 5 / 16, hashes and text bounds pass |
