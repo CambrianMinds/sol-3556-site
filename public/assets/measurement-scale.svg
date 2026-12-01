@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 272" role="img" aria-labelledby="scale-title scale-desc">
+  <title id="scale-title">One pixel, the fit deviations, and a human hair</title>
+  <desc id="scale-desc">All bars share the same linear scale, starting at zero. One original image pixel is approximately 293 micrometers, joint geometric fit RMS 111 micrometers, representative human hair diameter 75 micrometers, and rear prediction RMS 61 micrometers. Hair thickness varies.</desc>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#242b26">
+    <text x="4" y="20">One original image pixel</text><text x="316" y="20" text-anchor="end">293 µm</text>
+    <rect data-micrometers="293" x="4" y="30" width="293" height="12" fill="#59605a"/>
+    <text x="4" y="76">Joint geometric fit RMS</text><text x="316" y="76" text-anchor="end">111 µm</text>
+    <rect data-micrometers="111" x="4" y="86" width="111" height="12" fill="#304a3d"/>
+    <text x="4" y="132">Human hair (representative)</text><text x="316" y="132" text-anchor="end">75 µm</text>
+    <rect data-micrometers="75" x="4" y="142" width="75" height="12" fill="#9b5639"/>
+    <text x="4" y="188">Rear prediction RMS</text><text x="316" y="188" text-anchor="end">61 µm</text>
+    <rect data-micrometers="61" x="4" y="198" width="61" height="12" fill="#304a3d"/>
+    <path d="M4 224H304 M4 220V228 M104 220V228 M204 220V228 M304 220V228" fill="none" stroke="#59605a"/>
+    <g font-size="13" fill="#59605a">
+      <text x="4" y="245">0</text><text x="104" y="245" text-anchor="middle">100</text><text x="204" y="245" text-anchor="middle">200</text><text x="304" y="245" text-anchor="middle">300</text>
+      <text x="4" y="268">Micrometers (1,000 µm = 1 mm)</text>
+    </g>
+  </g>
+</svg>

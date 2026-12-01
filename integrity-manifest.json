@@ -27,6 +27,11 @@
       "sha256": "1500cb6df89fc5e4aa6755bea0e9c3dc3d20f60d03eb0ecdd6c8ab228bde3768"
     },
     {
+      "path": "public/assets/measurement-scale.svg",
+      "bytes": 1772,
+      "sha256": "18fb7b3a48e45761b59b2f43b04606fff540cd731cb4418f11bc19bc69ecaab8"
+    },
+    {
       "path": "public/assets/native-drxx.png",
       "bytes": 1176894,
       "sha256": "90ef1aff2f59915676e1ea342294b5e84ee14020ab4a127b896604250a1486b5"
@@ -48,8 +53,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 10642,
-      "sha256": "c7f67f57a90f280d552fc40449359f139b4d28d9a19fa7d6c153342cc6f51014"
+      "bytes": 12802,
+      "sha256": "f8c7ccb881dd46738666fd62d1d73d3587717ccfe3e8a497fd01cee23c73ed74"
     },
     {
       "path": "public/resource-manifest.json",
@@ -113,8 +118,8 @@
     },
     {
       "path": "public/style.css",
-      "bytes": 15960,
-      "sha256": "615d8d3d135817067ff64799c8e035006d5dc9213213535a2f589185207ae91f"
+      "bytes": 16663,
+      "sha256": "32ba5bb7dd3ba2b992a87adf14b702cfa757ca44e7508300279fac85760aecaf"
     }
   ]
 }
