@@ -13,3 +13,5 @@
 /* Explanatory scale stays within the existing editorial grid. */
 .finding-grid .technical-result{font-size:12px;margin-top:14px}.stat-comparison{font-size:34px;line-height:1.2}.measurement-scale{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:30px}.measurement-scale p{font-size:14px;color:var(--muted)}.measurement-scale figure{max-width:400px;width:100%;justify-self:end}.measurement-scale img{width:100%;height:auto}#rms,#physical-scale{scroll-margin-top:100px}
 @media(max-width:720px){.measurement-scale{grid-template-columns:1fr;gap:22px;padding-top:24px}.measurement-scale figure{justify-self:start}#rms,#physical-scale{scroll-margin-top:18px}}
+
+.demo-copy .technical-result{font:12px/1.5 var(--mono);color:#b9cbb8;margin-top:14px}.demo-copy .metric small{display:block;margin-bottom:5px}.demo-copy .scale-link{font-size:12px;color:#d5ded5;text-decoration-color:#879e8a}.demo-copy .scale-link:hover{color:#fff}

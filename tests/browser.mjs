@@ -35,7 +35,15 @@ async function checkDemo(page){
  assert.equal(await page.locator('#curve-layer').isVisible(),true);assert.equal(await page.locator('#anchor-layer').isVisible(),true);assert.equal(await page.locator('#test-layer').isVisible(),false);
  await page.locator('#next').click();
  assert.equal(await page.locator('#step-count').textContent(),'04 / 04');assert.equal(await page.locator('#test-layer').isVisible(),true);assert.equal(await page.locator('#rear-inset').isVisible(),true);
- assert.ok((await page.locator('#step-content').textContent()).includes('0.2084'));
+ const compareText=await page.locator('#step-content').textContent();
+ assert.ok(compareText.includes('Approximately 0.061 mm')&&compareText.includes('thickness of a human hair'));
+ assert.ok(compareText.includes('0.2084 original image pixels RMS')&&compareText.includes('perpendicular'));
+ for(const target of ['rms','physical-scale']){
+  const link=page.locator(`#step-content a[href="#${target}"]`);assert.equal(await link.count(),1);
+  await link.click();assert.equal(new URL(page.url()).hash,`#${target}`);assert.equal(await page.locator(`#${target}`).isVisible(),true);
+ }
+ assert.equal(await page.locator('.finding-grid .technical-result').count(),2);
+ assert.ok((await page.locator('#rms').textContent()).includes('cancel'));
  const observed=await page.locator('#test-layer rect').evaluateAll(es=>es.map(e=>[Number(e.getAttribute('x'))+.22,Number(e.getAttribute('y'))+.22]));
  const held=canonical.rear.filter(r=>r.membership==='withheld');observed.forEach((p,i)=>{near(p[0]+x,held[i].observed_xy[0]);near(p[1]+y,held[i].observed_xy[1]);});
  await page.locator('#image-toggle').click();assert.equal(await page.locator('#image-toggle').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#test-layer').isVisible(),false);assert.equal(await page.locator('#rear-inset').isVisible(),false);
@@ -49,7 +57,7 @@ try{
  for(const[name,engine]of Object.entries({chromium,firefox})){
   const browser=await engine.launch();
   try{
-   for(const[width,height]of [[1440,1000],[1024,900],[768,1024],[430,900],[360,900],[320,900]]){
+   for(const[width,height]of [[1440,1000],[1024,900],[768,1024],[430,900],[390,900],[360,900],[320,900]]){
     const context=await browser.newContext({viewport:{width,height},reducedMotion:'reduce'});
     await context.route('**/*',route=>{const url=route.request().url();if(url.startsWith(base+'/')||url.startsWith('data:'))return route.continue();external.push(url);return route.abort();});
     const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -68,8 +76,13 @@ try{
       assert.equal(await page.locator('a[href$="reconciliation.pdf"]').count(),0);
       assert.equal(await page.locator('a[href$="physical-reconstruction-companion.pdf"]').count(),1);
      }
-     if([1440,430,360].includes(width)){
-      if(location==='/')await page.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
+     if([1440,430,390,360,320].includes(width)){
+      if(location==='/'){
+       await page.getByRole('button',{name:'Step 4: Compare',exact:true}).click();
+       await page.locator('#demo').screenshot({path:path.join(qa,`${name}-${width}-compare.png`)});
+       await page.locator('#findings').screenshot({path:path.join(qa,`${name}-${width}-findings.png`)});
+       await page.locator('#physical-scale').screenshot({path:path.join(qa,`${name}-${width}-scale.png`)});
+      }
       await page.evaluate(()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur();window.scrollTo({top:0,behavior:'instant'});});
       await page.screenshot({path:path.join(qa,`${name}-${width}${location==='/'?'':'-review'}.png`),fullPage:true});
      }

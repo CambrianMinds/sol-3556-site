@@ -113,13 +113,13 @@
     },
     {
       "path": "public/site.js",
-      "bytes": 4960,
-      "sha256": "48f4245a9213b526f88fcbb9f66573c6e81e7156981f6c920712c3a4bc502b06"
+      "bytes": 5236,
+      "sha256": "67fdc73c94955b3e2107cf7044cf5b24104d18fa55e1cce290cafa09f363a649"
     },
     {
       "path": "public/style.css",
-      "bytes": 16663,
-      "sha256": "32ba5bb7dd3ba2b992a87adf14b702cfa757ca44e7508300279fac85760aecaf"
+      "bytes": 16931,
+      "sha256": "c59e9b35ed1875a34ef931c6c345e7ac94422aa43f653259893be9d1da2e366e"
     }
   ]
 }
