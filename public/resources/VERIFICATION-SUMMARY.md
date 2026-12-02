@@ -34,3 +34,11 @@ python -m venv .venv
 ```
 
 Use Python 3.12; on Linux/macOS use .venv/bin/python. Dependency installation requires package access; calculations run offline in temporary copies. The current PDFs and their checksums are listed separately in the website resource manifest. The website source repository includes the current document verification records in source-documents/.
+
+## Imaging scale (2 December 2026)
+
+NASA publicly reported 13 feet (3.96 m), consistent with the adopted 3.957 m.
+At 74 microradians per pixel, one pixel corresponds to 293 micrometres; joint-fit
+and withheld rear-prediction RMS values correspond to 111 and 61 micrometres.
+Canonical pixel scores and the November 24 archive remain unchanged.
+The current paper documents the public attribution and calibration references.

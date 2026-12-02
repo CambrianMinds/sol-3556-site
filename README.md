@@ -105,12 +105,15 @@ GitHub pushes alone do not deploy this site. No Git continuous deployment is ena
 ## Quantitative explanation revision
 
 The homepage distinguishes the 85-point joint fit from the six-anchor / eighteen-point
-rear prediction. It explains RMS before using the term in the findings, gives nominal
-projected equivalents, and compares the rear prediction with a representative hair.
+rear prediction. It explains RMS before using the term, gives physical equivalents
+at the imaging distance reported by NASA, and compares the rear prediction with
+a representative hair.
 The common-scale SVG uses 293, 111, 75 and 61 micrometers. The technical scale note
-under measurement protocols documents both instrument references, the historical
-focus-distance provenance and the unresolved product-camera transfer limitation.
-Canonical pixel results and all scientific downloads are unchanged by this revision.
+under measurement protocols documents both instrument references, the original
+focus-distance provenance and NASA's public 13-foot statement. The physical
+companion discussion retains the separate product-camera transfer limitation.
+Canonical pixel results are unchanged. The current paper, companion and brief
+include the distance attribution; the frozen research archive remains unchanged.
 
 Run `python tests/measurement-scale.py` to verify the conversions and proportional
 SVG bars. `npm test` covers fourteen Chromium/Firefox viewport combinations,

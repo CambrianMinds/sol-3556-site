@@ -6,7 +6,7 @@ Justin Bogner / Cambrian Minds Media | 30 November 2026
 
 Curiosity Mastcam product **3556MR1025170721700585C00** shows a small, partly embedded object with a near rim, far arc and upper boundary. Source imagery: NASA/JPL-Caltech/MSSS. Quantitative investigation: Justin Bogner.
 
-A common-section, common-axis image-plane model fits **85 stations at 0.3788 native image pixels RMS**: 35 front, 24 rear and 26 dorsal. In a separate test, the front/dorsal geometry is fixed and **six rear anchors** register the rear centre. The resulting curve predicts **18 withheld rear observations at 0.2084 native image pixels RMS**. RMS aggregates residual size across the scored observations.
+A common-section, common-axis image-plane model fits **85 stations at 0.3788 native image pixels RMS**: 35 front, 24 rear and 26 dorsal. In a separate test, the front/dorsal geometry is fixed and **six rear anchors** register the rear centre. The resulting curve predicts **18 withheld rear observations at 0.2084 native image pixels RMS**, equivalent to 61 micrometres at the imaging distance reported by NASA. RMS aggregates residual size across the scored observations. NASA reported 13 feet (3.96 m), consistent with the adopted 3.957 m; one pixel corresponds to 293 micrometres and the joint-fit RMS to 111 micrometres. The paper documents the attribution and scale.
 
 ## What the geometry suggests
 

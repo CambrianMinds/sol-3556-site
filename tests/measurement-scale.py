@@ -1,10 +1,17 @@
 """Check explanatory conversions and common-scale SVG without refitting science."""
 from pathlib import Path
+from decimal import Decimal
 import json
 import math
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+assert Decimal(13) * Decimal('0.3048') == Decimal('3.9624')
+assert Decimal('3.9624') - Decimal('3.957') == Decimal('0.0054')
+for page in ['public/index.html', 'public/review/index.html']:
+    text = (ROOT / page).read_text(encoding='utf-8')
+    assert '13 feet' in text and '3.957' in text and '3.96' in text
+    assert 'https://people.com/nasa-identifies-party-hat-shaped-object-found-on-mars-that-stumped-experts-11936714' in text
 mm_per_pixel = 74e-6 * 3957
 values = [1, 0.3788, 0.2084]
 expected_mm = [0.293, 0.111, 0.061]

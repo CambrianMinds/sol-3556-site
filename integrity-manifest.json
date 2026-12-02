@@ -53,13 +53,13 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 12924,
-      "sha256": "e823e186a690bf325ca4e6042b4e16a19301e208317b894c466c382e6df9d012"
+      "bytes": 13352,
+      "sha256": "ad62624ee5f4117f88946cddff9cb0f08cad5f559f06194f9ac5f9e9ccbd6098"
     },
     {
       "path": "public/resource-manifest.json",
-      "bytes": 3113,
-      "sha256": "4f8dc78661e9193053af50ac82bbc399fd3621319610ee59fd5c91cc58a174de"
+      "bytes": 3431,
+      "sha256": "c4c97cd511f26759b85f1615c9c2eebb5e21482775dac88b2a9270d363736b98"
     },
     {
       "path": "public/resources/CLAIM-INDEX.json",
@@ -73,13 +73,18 @@
     },
     {
       "path": "public/resources/martian-cylinder-technical-paper.pdf",
-      "bytes": 2817239,
-      "sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
+      "bytes": 2818297,
+      "sha256": "b690cd41ea41e8f7b2b41d37aa2db1cc3bab61297ebddc2509a017e20436389d"
+    },
+    {
+      "path": "public/resources/measurement-scale-provenance.md",
+      "bytes": 4919,
+      "sha256": "16f8875f91f91074de6c9db82d09448bc0a05eae931d15454944fbd50e025c23"
     },
     {
       "path": "public/resources/physical-reconstruction-companion.pdf",
-      "bytes": 1058628,
-      "sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
+      "bytes": 1060737,
+      "sha256": "b767a5cfb0e250981a43f5c16a8c9045eb10fa5f92bce4d052ea2b7f3b52511e"
     },
     {
       "path": "public/resources/REVIEW-RESPONSE.md",
@@ -88,8 +93,8 @@
     },
     {
       "path": "public/resources/REVIEWER-BRIEF.pdf",
-      "bytes": 6661,
-      "sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be"
+      "bytes": 6837,
+      "sha256": "d0ddf3f2fa7798991ff5080b4ccf0a143b364b4b745951e3b96a23cf24baef97"
     },
     {
       "path": "public/resources/sol-3556-independent-review-2026-11-24.zip",
@@ -103,18 +108,18 @@
     },
     {
       "path": "public/resources/VERIFICATION-SUMMARY.md",
-      "bytes": 2283,
-      "sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51"
+      "bytes": 2706,
+      "sha256": "f68cf00d8f9744a6ff69462fd4d3e16a43a18f22b10ed71cad19661d167129f1"
     },
     {
       "path": "public/review/index.html",
-      "bytes": 13453,
-      "sha256": "d65b73f512e59abcdb29a69e263ebe9e0b7f810b4d64721f6e2d285693294672"
+      "bytes": 13790,
+      "sha256": "b26435244a7519976ea11ab96efd889ff90828f952e7af20fd040c6795ef7ea4"
     },
     {
       "path": "public/site.js",
-      "bytes": 5236,
-      "sha256": "67fdc73c94955b3e2107cf7044cf5b24104d18fa55e1cce290cafa09f363a649"
+      "bytes": 5275,
+      "sha256": "0dcac2745c4cbb558b855bcff5e305a88566312408e2f4e8c455b45b4f429f8d"
     },
     {
       "path": "public/style.css",

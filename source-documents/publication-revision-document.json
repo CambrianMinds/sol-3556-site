@@ -101,6 +101,12 @@
     },
     {
       "kind": "paragraph",
+      "text": "The adopted camera-to-object distance of 3.957 m is consistent with NASA's publicly reported 13 ft (3.96 m), communicated in March 2026 [P1]. With the Mastcam-100 nominal angular pixel scale of 74 microradians per pixel, the image-plane scale is 0.293 mm per pixel. The 85-station joint-fit and eighteen-observation withheld rear-prediction RMS residuals correspond to 111 and 61 micrometres, respectively. These are physical equivalents of image-plane residuals.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
       "text": "Two calibrated left-camera acquisitions independently show the feature and place it near four metres. Their image registration and projection details are provided in the physical reconstruction companion.",
       "style": "body",
       "markup": false
@@ -265,9 +271,16 @@
       "text": "Primary data: NASA PDS Mastcam RDR product 3556MR1025170721700585C00 and the calibrated left products identified in the physical reconstruction companion. Instrument and calibration references retained from the original manuscript: Malin et al. (2017), doi:10.1002/2016EA000252; Bell et al. (2017), doi:10.1002/2016EA000219. Numerical results are derived from the packaged arrays and completed run records.",
       "style": "body",
       "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "[P1] Phillipp, C. (2026). NASA Identifies Party Hat-Shaped Object Found on Mars That Stumped Experts. People, 28 March. Reports email correspondence with a NASA spokesperson.",
+      "style": "body",
+      "markup": false
     }
   ],
   "edition_label": "Focused research edition - 30 November 2026",
+  "measurement_scale_provenance_sha256": "16f8875f91f91074de6c9db82d09448bc0a05eae931d15454944fbd50e025c23",
   "source_evidence_sha256": {
     "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
     "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
@@ -275,5 +288,5 @@
     "reproducibility/runs/revision-final/workspace/audit/predictive-validation/results.json": "16e78eff2010772df56aff543227b108589b4a5816d8d33b1f3efdd52531261c",
     "papers/build_guarded_figure.py": "11c7a13143d6da127200f7eacba18e888f799f510f04bf15a1015a979b0a7652"
   },
-  "content_sha256": "21b77e9d67e2bbb80af81fbdabb0242418fea94e0560fd46dc9798a1f46fbf56"
+  "content_sha256": "8ffe8db1396e777700dd9bc5edbc7c725ea8b8c9bbf83975ebd2878ec811fb98"
 }

@@ -2,8 +2,8 @@
   "run": "revision-final",
   "run_fingerprint": "b11d21d5472aaedd55d73656982d71bd1d56e82351590d44448fc9d57c659d86",
   "edition": "reconciled",
-  "publication_builder_sha256": "3ba77c558de9af9f080b9075f4a2da23bbf097f9dd9d76f71dcc9e5abdfb14d8",
-  "reconciliation_editorial_sha256": "2a7dd3645b22f777d492f3ba6f99073d56638b07ee2781613130739900f289fd",
+  "publication_builder_sha256": "28a8c0b1562533c60c00261e6c3fcbb92ad567e527d6762e4fa59db78e289953",
+  "reconciliation_editorial_sha256": "2c272147518807959b573339c719ee1f4f5088f9395b2899340f76031dffe868",
   "reconciliation_evidence_sha256": {
     "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
     "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
@@ -13,7 +13,7 @@
   },
   "editorial_source_sha256": "88d4b3741b85a887d0575b81671a5980522a1a440727a5de9877ee525f1e9b42",
   "figure_generator_sha256": "352c39f3488373880257b6ee24dfffc24852744066eaf0bcfdd1efe5ba6e6a57",
-  "tex_sha256": "359702a9a54f7943b252fa6ed3ac03083734cdf5ff6ad2e4212b2b89eb63be44",
+  "tex_sha256": "fb76a2d0dadb962635fd85a2f2ed090f74e256901208aa69c7e07bda0d7fd2b1",
   "figures": [
     {
       "number": 1,
@@ -47,9 +47,9 @@
   "verification": {
     "passed": true,
     "pages": 6,
-    "scientific_units_checked": 51,
+    "scientific_units_checked": 53,
     "errors": [],
-    "source_document_sha256": "21b77e9d67e2bbb80af81fbdabb0242418fea94e0560fd46dc9798a1f46fbf56",
-    "pdf_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
+    "source_document_sha256": "8ffe8db1396e777700dd9bc5edbc7c725ea8b8c9bbf83975ebd2878ec811fb98",
+    "pdf_sha256": "b690cd41ea41e8f7b2b41d37aa2db1cc3bab61297ebddc2509a017e20436389d"
   }
 }

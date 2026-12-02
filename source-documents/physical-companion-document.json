@@ -23,6 +23,12 @@
     },
     {
       "kind": "paragraph",
+      "text": "The adopted camera-to-object distance of 3.957 m is consistent with NASA's publicly reported 13 ft (3.96 m), communicated in March 2026 [P1]. With the Mastcam-100 nominal angular pixel scale of 74 microradians per pixel, the image-plane scale is 0.293 mm per pixel. The 85-station joint-fit and eighteen-observation withheld rear-prediction RMS residuals correspond to 111 and 61 micrometres, respectively. These are physical equivalents of image-plane residuals.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
       "text": "1  Body-model comparisons",
       "style": "chapter",
       "markup": false,
@@ -187,7 +193,7 @@
     },
     {
       "kind": "paragraph",
-      "text": "The registered comparison uses 81 withheld surrounding-image matches with local RMS 0.1997 px. Literal camera-label transfer at the historical nominal range differs from that image correspondence by 12.748 px at the front centre. The shadow scores therefore describe the registered image comparison, rather than an independently calibrated metric camera transfer. Receiver orientation is fitted, so shadow agreement does not determine a unique body shape.",
+      "text": "The registered comparison uses 81 withheld surrounding-image matches with local RMS 0.1997 px. Literal camera-label transfer at the adopted 3.957 m range differs from that image correspondence by 12.748 px at the front centre. The shadow scores therefore describe the registered image comparison, rather than an independently calibrated metric camera transfer. Receiver orientation is fitted, so shadow agreement does not determine a unique body shape. The historical and DRXX product camera centres differ by 89.478 mm. NASA's publicly reported 13 ft supports the adopted range but does not resolve this product-camera coordinate-transfer discrepancy.",
       "style": "body",
       "markup": false
     },
@@ -202,14 +208,33 @@
       "text": "All values and figures are retained from the completed revision-final run and the recovered shadow audit. The original November 24 research ZIP remains unchanged and includes the historical manuscript and broader exploratory studies. This companion introduces no new fitting. The primary article, this companion and the historical archive have distinct publication roles.",
       "style": "body",
       "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "[P1] Phillipp, C. (2026). NASA Identifies Party Hat-Shaped Object Found on Mars That Stumped Experts. People, 28 March. Reports email correspondence with a NASA spokesperson.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Instrument calibration: Bell et al. (2017), doi:10.1002/2016EA000219.",
+      "style": "body",
+      "markup": false
+    },
+    {
+      "kind": "paragraph",
+      "text": "Instrument description: Malin et al. (2017), doi:10.1002/2016EA000252.",
+      "style": "body",
+      "markup": false
     }
   ],
   "edition_label": "Focused research edition - 30 November 2026",
+  "measurement_scale_provenance_sha256": "16f8875f91f91074de6c9db82d09448bc0a05eae931d15454944fbd50e025c23",
   "source_evidence_sha256": {
     "papers/history/2026-11-24-pre-reconciliation/publication-revision-document.json": "f11d8b0288120b27e87508a7f380b6dc17b1893b4718951350ef8b2d9cdb675e",
     "audit/physical-reconstruction-reconciliation/historical-results/verification.json": "c8ce83a7cb8f988fa4f864fbc43e3954867c6815f3c7344b93cf4f1524cd9c42",
     "audit/physical-reconstruction-reconciliation/recovered-two-way-comparison.json": "3eea3a2c3dde1a372015ac185587e69d15042324a93bcca9fad1efaae2843e96",
     "reproducibility/runs/revision-final/workspace/audit/predictive-validation/results.json": "16e78eff2010772df56aff543227b108589b4a5816d8d33b1f3efdd52531261c"
   },
-  "content_sha256": "5925e37f1d746be5d58cc8b274a8c18731868cbba42592e4cd18f665f1d211f3"
+  "content_sha256": "a4109b454eac0143b297cf94bcac25f4bacb8614cd4786f8c5cb747e17d7d685"
 }

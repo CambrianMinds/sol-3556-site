@@ -1,3 +1,18 @@
+# NASA distance attribution, 2 December 2026
+
+The current release has 25 public files, including measurement-scale provenance.
+The primary paper and companion each have six pages; the brief has two. The
+People account of NASA spokesperson email correspondence is linked visibly
+from the introduction and technical scale note. Canonical coordinates, images,
+scale-graphic proportions and frozen archive bytes are unchanged.
+All fourteen Chromium/Firefox viewport cases pass, including 320, 360, 390 and
+430 px, local links, download hashes and all demonstration stages.
+Desktop/mobile scale and demonstration screenshots were inspected. The
+research release also verifies 171 protected review files, 82 frozen suite
+files, 605 run-evidence files and nine release-safety tests.
+
+The following sections describe earlier presentations and verification runs.
+
 # Local verification output
 
 ## Quantitative explanation revision

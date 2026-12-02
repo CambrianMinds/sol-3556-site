@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "pages": 5,
-  "scientific_units_checked": 46,
+  "pages": 6,
+  "scientific_units_checked": 50,
   "errors": [],
-  "source_document_sha256": "5925e37f1d746be5d58cc8b274a8c18731868cbba42592e4cd18f665f1d211f3",
-  "pdf_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
+  "source_document_sha256": "a4109b454eac0143b297cf94bcac25f4bacb8614cd4786f8c5cb747e17d7d685",
+  "pdf_sha256": "b767a5cfb0e250981a43f5c16a8c9045eb10fa5f92bce4d052ea2b7f3b52511e"
 }

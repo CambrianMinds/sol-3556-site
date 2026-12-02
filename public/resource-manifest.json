@@ -1,31 +1,38 @@
 [
   {
+    "source": "current-measurement-scale-provenance",
+    "target": "resources/measurement-scale-provenance.md",
+    "bytes": 4919,
+    "source_sha256": "16f8875f91f91074de6c9db82d09448bc0a05eae931d15454944fbd50e025c23",
+    "target_sha256": "16f8875f91f91074de6c9db82d09448bc0a05eae931d15454944fbd50e025c23"
+  },
+  {
     "source": "martian-cylinder-technical-paper",
     "target": "resources/martian-cylinder-technical-paper.pdf",
-    "bytes": 2817239,
-    "source_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15",
-    "target_sha256": "d3700e80e1f28b9cde9ac2252e2087a072cb7cf299602ad084537f47c415ac15"
+    "bytes": 2818297,
+    "source_sha256": "b690cd41ea41e8f7b2b41d37aa2db1cc3bab61297ebddc2509a017e20436389d",
+    "target_sha256": "b690cd41ea41e8f7b2b41d37aa2db1cc3bab61297ebddc2509a017e20436389d"
   },
   {
     "source": "physical-reconstruction-companion",
     "target": "resources/physical-reconstruction-companion.pdf",
-    "bytes": 1058628,
-    "source_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468",
-    "target_sha256": "4de3f01f20e1bc4c4ed21df8567921bc5304e2a7525296f79fb254d0774d8468"
+    "bytes": 1060737,
+    "source_sha256": "b767a5cfb0e250981a43f5c16a8c9045eb10fa5f92bce4d052ea2b7f3b52511e",
+    "target_sha256": "b767a5cfb0e250981a43f5c16a8c9045eb10fa5f92bce4d052ea2b7f3b52511e"
   },
   {
     "source": "current-reviewer-brief",
     "target": "resources/REVIEWER-BRIEF.pdf",
-    "bytes": 6661,
-    "source_sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be",
-    "target_sha256": "5d1a42374897bcd84e90684952f17b6dcf9b5a8e205a0ac2a79238e5f9d743be"
+    "bytes": 6837,
+    "source_sha256": "d0ddf3f2fa7798991ff5080b4ccf0a143b364b4b745951e3b96a23cf24baef97",
+    "target_sha256": "d0ddf3f2fa7798991ff5080b4ccf0a143b364b4b745951e3b96a23cf24baef97"
   },
   {
     "source": "current-verification-summary",
     "target": "resources/VERIFICATION-SUMMARY.md",
-    "bytes": 2283,
-    "source_sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51",
-    "target_sha256": "3aeac7a4af9a05942fc21a4e6ae7f1361f01b7504977ab216002dbffb92e4f51"
+    "bytes": 2706,
+    "source_sha256": "f68cf00d8f9744a6ff69462fd4d3e16a43a18f22b10ed71cad19661d167129f1",
+    "target_sha256": "f68cf00d8f9744a6ff69462fd4d3e16a43a18f22b10ed71cad19661d167129f1"
   },
   {
     "source": "frozen-three-family-held-out-residuals",
